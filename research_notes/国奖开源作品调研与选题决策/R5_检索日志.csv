@@ -1,1 +1,13 @@
 研究线,平台,检索式,命中范围,有效线索,排除的典型案例,无法访问的链接,备注
+C06,tiaozhanbei.net（官网）,/tzb/results 成绩公布栏目逐条打开,9 篇成绩公告（第17-19届大挑、揭榜挂帅、人工智能+、第13-14届小挑）,下载 6 个 PDF；第18届大挑授奖名单与第18届揭榜挂帅名单为文本 PDF，其余为扫描图（以图像逐页查看）,—,—,A 级证据主来源；第19届揭榜挂帅名单按“题目→学校→作品→奖次”排列，可唯一定位
+C06,tiaozhanbei.net PDF（扫描件）,第十九届2024揭榜挂帅拟授奖名单：页眉拼图定位华为题(37-38页)、量电融合题(63页)、发电设备检修题(41页)、丝路InOS题(23页),70 页,P301 拔萝卜的工程队=特等奖；P302 慧眼识瑕=一等奖；P303 浙江师范大学=三等奖；P304 东南大学=擂主,—,—,构成同年同题不同奖级对照组
+C06,tiaozhanbei.net PDF（文本）,第十八届揭榜挂帅拟授奖名单 grep 华为/疲劳驾驶,题目1 疲劳驾驶 20 件,P305 华中科技大学二等奖,—,—,
+C06,GitHub search/repositories,第十九届挑战杯；揭榜挂帅；挑战杯 人工智能+；Challenge Cup first prize；揭榜挂帅 靶场/银河麒麟/数字人/知识图谱/PTZ/5G 等,共约 30 个仓库,HUSTMiracle、Anionex×2、HZAI-ZJNU、XLin-He、junzheyi、Nobody-Zhang、reJessica/Range_test_platform、luoboQAQ/video_classification,daka-agent/tzb-topic-reference（第三方汇总网页，非作品）；Shaker-Chen 爬虫；BytooSherry 指导流程 harness,—,多数挑战杯仓库不写学校，需靠官方名单作品名反查
+C07,cy.ncss.cn（官网）,首页、大赛动态、2026 通知 PDF,通知+高教主赛道方案（12 页 PDF）,评审背景：创意组/创业组划分、股权要求、奖项数量,官网无公开历届获奖名单页面,t3.chei.com.cn（评审规则 zip，网络策略拒绝）,C07 未找到可与官方名单对应的软件仓库
+C05,www.c4best.cn（官网）,首页,SPA 空壳,—,—,web.moocollege.com（前端与数据接口主机，网络策略拒绝）；https://www.c4best.cn TLS 失败，http 可达但无内容,C05 官方结果无法读取，证据最多 C/D
+C08,iot.sjtu.edu.cn（官网）,首页（curl 与 WebFetch）,HTTP 403“您的访问被阻止”（站点 WAF）,—,—,iot.sjtu.edu.cn（站点自身拦截，非代理）,C08 证据最多 C
+C18,blog.csdn.net（组委会秘书长卓晴博客）,文章列表与《第二十届…全国总决赛获奖名单》150608374,列表第1页可取，详情页反爬（521/JS 挑战）,WebSearch 摘要：RUN ACCM2025 完全模型组一等奖；银河猫狗 智能视觉组一等奖第5；杭电人工智能模型一队 A组第四一等奖（21届表格系博主用 AI 整理）,—,blog.csdn.net/zhuoqingjoking97298/article/details/150608374、/164302222（反爬）；gitcode.csdn.net（DNS 拒绝）,只能记 D（仅搜索摘要）
+C17,WebSearch（bilibili/tiaozhanbei 域）,RoboMaster 2025 超级对抗赛 全国赛 获奖名单,比赛视频、区域赛新闻,华南理工大学华南虎 2025 南部区域赛冠军（高校专区新闻，B 级但为区域赛）,—,www.robomaster.com（DNS 拒绝）、bbs.robomaster.com（未在白名单）,RoboMaster 全国奖级无法核实，C17 线索均为 C/D
+C05/C08/C10/C16/C17/C18,GitHub search/repositories + code search（第一轮）,中国高校计算机大赛/移动应用创新赛/网络技术挑战赛/大数据挑战赛/微信小程序/物联网设计竞赛/嵌入式芯片/数字媒体科技作品/RoboMaster 开源/智能车 国一 等约 60 个检索式,约 400 个仓库,见 R5_leads.csv P316–P389,2018-2020 届仓库（超出时间窗）；SoundStorybook-iOS（无代码）；Some-Many-Books 等噪声；课程作业/经验分享仓库,—,第一轮结果，本轮复核后入表
+C18,WebSearch（blog.csdn.net 域）,第二十届总决赛获奖名单 完全模型组/智能视觉组；第二十一届人工智能模型组,3 次,P376、P377、P384 获 D 级旁证,翻斗车三队未检出,同上,
+C10,—,嵌入式芯片与系统设计竞赛官网,未尝试（不在白名单）,—,Lucian-prog/2025-fpga-anlogic-audio-solution、Floatkyun/Ultra-Vision 属“全国大学生FPGA创新设计竞赛”（fpga.nuedc.cn），与 C10 不同赛事，单列待核,嵌入式大赛官网,C10 全部为 C 级自述
