@@ -1,0 +1,15 @@
+研究线,平台,检索式,命中范围,有效线索,排除的典型案例,无法访问的链接,备注
+R6,GitHub search/repositories（第一批）,开放原子开源大赛 / 开放原子 大赛 / OpenAtom competition / CCF开源创新大赛 / 开源创新大赛 / 中国软件开源创新大赛,10/5/3/6/84/16 条,SQLoptimize(经 README 检索)、Easy-Graph,大量政治/资源合集仓库噪声（china-dictatorship、funNLP 等）,,中文关键词在 GitHub 仓库检索中噪声极高，需加 in:readme 或换代码检索
+R6,GitHub search/repositories（第一批）,智能体 大赛 一等奖 / agent 大赛 一等奖 / 智能体 大赛 全国 / 全国一等奖 大模型 / 一等奖 RAG 大赛,1/1/5/1/1,NexaSight(区域赛)、fraudlens(RAICOM)、oh-smartcampus、anxun-agent、2024-BaiduAI-LLM-DSI,NexaSight 仅区域赛一等奖→不计国奖,,
+R6,GitHub search/repositories（第一批）,信息安全作品赛 / 信息安全竞赛 作品赛 一等奖 / 第十七届 信息安全 / 第十八届 信息安全 / 第十九届 信息安全,42/1/9/5/3,KeyAttacker、MiniSentry-Static、BionumericKey、teapot-4l8/backend(ERASER)、SigSP-Fuzz、BlockImage_System、Trusted-Camera,CTF-Archives 系列为创新实践能力赛(CTF)题目存档，非作品赛；G-WS 水印系统为校赛一等奖,,
+R6,GitHub search/repositories（第一批）,软件测试大赛 / 软件测试大赛 一等奖,26/0,xiaowei_team084、developer-testing-contest-skill、xiaowei-eval-toolkit,jishenghui/MOOCTEST 为题库；多为练习/题解,,
+R6,GitHub search/repositories（第一批）,飞桨 黑客松 / PaddlePaddle Hackathon / 星火杯 / 通义千问 大赛 / coze 比赛 / 智谱 大赛 / 昇腾 AI创新大赛 / 全国人工智能应用创新大赛 / 鸿蒙高校创新赛 / 开源鸿蒙大学生创新大赛,1/3/29/2/2/3/3/20/12/9,gradloop-ragsdk-omni、Ascend 算子赛 3 仓、anxun-agent 等全国人工智能应用创新大赛参赛仓,星火杯同名多为高校校内赛（重邮、西电星火杯）,,
+R6,GitHub search/code,开放原子开源大赛 获奖 language:Markdown / CCF开源创新大赛 一等奖 / 竞赛训练营 OpenHarmony 一等奖 / 信息安全作品赛 一等奖 / 智能体 大赛 全国一等奖,18/7/7/9/67,PFCCLab/blog 三篇获奖博文、hust-open-atom-club 荣誉页、OpenTenBase/website 新闻、ECNU/OpenSODA,个人总结类 md,,
+R6,主办方网站源码仓库（GitHub）,OpenTenBase/website content/chinese/news（grep 收官/获奖/一等奖）,17 篇,news-post-53 决赛名单、news-post-55 获奖名单（两赛项）、news-post-40 规则,,competition.atomgit.com（ENOTFOUND）,
+R6,主办方网站源码仓库（GitHub）,higress-group/higress-group.github.io src/content/blog（grep 获奖名单/挑战赛）,5 篇,获奖名单公布（2025-12-30）、赛题规则（2025-10-10）,,img.alicdn.com（获奖名单为图片，403）；higress.ai（ENOTFOUND）,名单仅以图片发布，无法提取队名
+R6,赛项承办方博客（GitHub PFCCLab/blog）,grep 一等奖/获奖,12 篇,第一届开放原子开源大赛飞桨贡献赛获奖表（含 AtomGit 地址）、PaddleOCR 算法模型挑战赛获奖表（含 AtomGit 地址）、第六届 CCF 开源创新大赛飞桨赛题获奖 GitHub 账号,启航计划/黑客松结项为社区活动奖，不计国奖,atomgit.com/gitcode.com 仓库（HTTP 418，WebFetch 与 git ls-remote 均失败）,
+R6,主办方资源仓（GitHub Yeti-791/Tsec-Hackathon）,README 全文,三届排名与获奖表,首届前20（14 行含仓库）、第二届前20、第三届决赛获奖表与线上赛冠军,,zc.tencent.com、mp.weixin.qq.com（未尝试/不可用）,资源仓自称官方，维护者身份为推断
+R6,第三方聚合（GitHub carpentry-liu/agent-skill-podium）,data/competitions.json 中国大陆条目,11 场,Vibe Coze AI 挑战赛（扣子，2025）、Create@AI 创客松第四季（阿里云/魔搭/Datawhale，2024）、火山杯 Agent 创新大赛 2026、第二届腾讯云黑客松,作品链接多为飞书文档/魔搭创空间，非 GitHub 源码,developer.volcengine.com、startup.aliyun.com（未在白名单）,聚合仓只作线索，证据最多 D，需回到官方页
+R6,WebFetch,developer.aliyun.com/article/1657773（第二届开放原子大赛 OS Copilot 学习赛获奖名单）,1,确认赛项存在（龙蜥社区 2025-03-20 发布）,正文仅“恭喜。”，名单为图片,,
+R6,WebFetch/curl,gitcode.com/oh-smartcampus/000057、gitee.com/oh-smartcampus/000057、gitcode.csdn.net 开源鸿蒙大学生创新大赛结果公示,3,无,,gitcode.com（418）、gitee 该路径 404、gitcode.csdn.net（ENOTFOUND，不在白名单）,开源鸿蒙大学生创新大赛 2026 结果公示仅在 gitcode.csdn.net
+R6,WebSearch,开放原子大赛 狼人杀 获奖名单 / CCF 第八届 openvela 获奖名单 / 2024 百度商业AI技术创新大赛 一等奖 / 信安作品赛 ERASER 二等奖 / 软件测试大赛 小微 AI 获奖名单 / 腾讯开悟 2026 3v3,6 次,仅赛事存在性信息（百度商业 AI 大赛由中国人工智能学会主办、百度商业联合主办；openvela 赛程 7-10 提交、8-04~8-10 决赛评审）,搜索摘要未给出任何名单,,官方名单多在微信公众号/官网，搜索引擎不收录
