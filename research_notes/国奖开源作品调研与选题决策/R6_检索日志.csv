@@ -13,3 +13,12 @@ R6,第三方聚合（GitHub carpentry-liu/agent-skill-podium）,data/competition
 R6,WebFetch,developer.aliyun.com/article/1657773（第二届开放原子大赛 OS Copilot 学习赛获奖名单）,1,确认赛项存在（龙蜥社区 2025-03-20 发布）,正文仅“恭喜。”，名单为图片,,
 R6,WebFetch/curl,gitcode.com/oh-smartcampus/000057、gitee.com/oh-smartcampus/000057、gitcode.csdn.net 开源鸿蒙大学生创新大赛结果公示,3,无,,gitcode.com（418）、gitee 该路径 404、gitcode.csdn.net（ENOTFOUND，不在白名单）,开源鸿蒙大学生创新大赛 2026 结果公示仅在 gitcode.csdn.net
 R6,WebSearch,开放原子大赛 狼人杀 获奖名单 / CCF 第八届 openvela 获奖名单 / 2024 百度商业AI技术创新大赛 一等奖 / 信安作品赛 ERASER 二等奖 / 软件测试大赛 小微 AI 获奖名单 / 腾讯开悟 2026 3v3,6 次,仅赛事存在性信息（百度商业 AI 大赛由中国人工智能学会主办、百度商业联合主办；openvela 赛程 7-10 提交、8-04~8-10 决赛评审）,搜索摘要未给出任何名单,,官方名单多在微信公众号/官网，搜索引擎不收录
+R6,WebSearch（developer.aliyun.com 限定）,获奖名单 智能体 挑战赛 开放原子 一等奖 GitHub,10 条,CCF 开源创新大赛 Mooncake 赛题获奖名单文章（正文无名单）、龙蜥机密赛题决赛、首届启真问智人工智能大赛,,,
+R6,WebSearch（blog.csdn.net/gitee/gitlink 限定）,OpenHarmony 竞赛训练营 获奖 一等奖 作品 名单,10 条,首届训练营一等奖华科病床巡检终端（摘要）、开放原子开源大赛（第二批）官方 CSDN、openharmony-sig/online_event 学生挑战赛作品库,,blog.csdn.net 两篇官方文章 HTTP 521,
+R6,WebFetch（gitee）,gitee.com/openharmony-sig/online_event/tree/master/solution_student_challenge,约 58 件作品,OpenHarmony 解决方案学生挑战赛作品目录与奖项设置,README 不标注每件作品奖级，无法对应,,
+R6,WebSearch / WebFetch（gitlink）,CCF开源创新大赛 获奖名单 公示 开源任务挑战赛道 2026；www.gitlink.org.cn/competitions/2026,—,第八届大赛页存在、开源 GPU 生态赛 S1 已公布榜单（摘要）,,gitlink competitions/2026 HTTP 503（且为前端渲染）,
+R6,WebSearch,第三届开放原子大赛 获奖名单 公布 2026 赛项 一等奖 高校 智能体,9 条,武汉学院“量子工坊”ModelEngine AI 创新应用学习赛一等奖（摘要）,,www.whxy.edu.cn 未在白名单,
+R6,GitHub search/repositories,病理 智能体 Nexent / 量子工坊 Nexent / ModelEngine AI创新应用学习赛 / alkaerr / 腾讯云智能攻防挑战赛 / 王座协议,1/0/0/0/11/12,hh-kid/HistoTrace（自述华为 ICT 大赛，转 C19）、lalo404-sk/hunnu_tencent（第三届安全智子参赛）、tsecbench-agent（设计文档，未实现）,王座协议结果全为噪声；第三届决赛一等奖 alkaerr 无公开仓库,,
+R6,GitHub search/code,开放原子大赛 获奖名单 一等奖 / 开放原子 赛项 一等奖 二等奖 队伍,1/14,确认 OpenTenBase、Higress 为仅有的承办方站点源码命中,piaoduoduo/VMObserve 为 OS 赛；dromara 为互联网发展创新大赛,,
+R6,git clone（www.modelscope.cn 创空间）,lvzhaobo/BedtimeStory、flowscolors/chaos_agent、Jacob2023/AI_Creative_Advertising_Company,3,两个创空间可克隆（2024-04-12、2024-04-20）,Jacob2023 创空间需登录,,
+R6,git ls-remote / WebFetch（gitcode.com）,paddleocr_competition/openocr、ocr_recognition、RecognitionPioneer；oh-smartcampus/000057,4,无,,gitcode.com HTTP 418（git 与 WebFetch 均拒绝）,AtomGit 是开放原子/开源鸿蒙赛事的官方提交平台，此项阻塞影响最大

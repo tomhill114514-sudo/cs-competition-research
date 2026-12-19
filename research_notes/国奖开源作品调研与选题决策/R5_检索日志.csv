@@ -11,3 +11,7 @@ C17,WebSearch（bilibili/tiaozhanbei 域）,RoboMaster 2025 超级对抗赛 全�
 C05/C08/C10/C16/C17/C18,GitHub search/repositories + code search（第一轮）,中国高校计算机大赛/移动应用创新赛/网络技术挑战赛/大数据挑战赛/微信小程序/物联网设计竞赛/嵌入式芯片/数字媒体科技作品/RoboMaster 开源/智能车 国一 等约 60 个检索式,约 400 个仓库,见 R5_leads.csv P316–P389,2018-2020 届仓库（超出时间窗）；SoundStorybook-iOS（无代码）；Some-Many-Books 等噪声；课程作业/经验分享仓库,—,第一轮结果，本轮复核后入表
 C18,WebSearch（blog.csdn.net 域）,第二十届总决赛获奖名单 完全模型组/智能视觉组；第二十一届人工智能模型组,3 次,P376、P377、P384 获 D 级旁证,翻斗车三队未检出,同上,
 C10,—,嵌入式芯片与系统设计竞赛官网,未尝试（不在白名单）,—,Lucian-prog/2025-fpga-anlogic-audio-solution、Floatkyun/Ultra-Vision 属“全国大学生FPGA创新设计竞赛”（fpga.nuedc.cn），与 C10 不同赛事，单列待核,嵌入式大赛官网,C10 全部为 C 级自述
+C06,GitHub search/repositories（名单反查）,第十八届揭榜挂帅名单中 12 个有区分度的 IT 作品名：EasyAvatar、TensorQ、Quantric、Quanfica、TrustMe、PipeBot、3Dify、VirEvol、FluVar、SmartEye、GREAT_DMS、Viral Escape Finder,12 次检索,0（无对应仓库）,同名无关仓库（rkotha82/quanfica 2020、jsheen/virEvol 等）,—,说明挑战杯获奖作品公开源码比例低；反查命中率 0/12
+C06,GitHub search/repositories,挑战杯 二等奖/全国一等奖/国赛/大挑 国赛/揭榜挂帅（第一轮结果复核）,约 60 个仓库,P307 JobPulse、P308 ICMA、P309 knowledge-action-engine、P310 smart-motion-ai、P311 FirmHound、P315 qunxue,数学建模“挑战杯”（MathorCup）、校级/省级奖、2017 届特等奖（超出时间窗）、定制网站,—,2025 起擂台赛官方逐项名单未公开，均停留 C/D
+C06,tiaozhanbei.net 新闻稿,2025 年度揭榜挂帅擂台赛人工智能/新一代信息技术领域（15805/15806）,2 篇,获奖数量统计（无逐项名单）,—,—,
+C17/C18,WebSearch（tiaozhanbei.net 域，高校专区）,高校专区 RoboMaster 全国赛一等奖；智能汽车竞赛全国总决赛一等奖,2 次,仅华南虎南部区域赛冠军（区域赛）,—,—,高校专区可作为 B 级渠道，但本轮未命中全国奖
