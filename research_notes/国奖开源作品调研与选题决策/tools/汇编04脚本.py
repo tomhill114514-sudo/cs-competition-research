@@ -71,7 +71,9 @@ for D in sorted(d):
     v=d[D]; L.append(f"| {D} | {dname.get(D,'')} | {v[0]} | {v[1]} | {v[2]} | {v[3]} | {'、'.join(x[1] for x in sorted(v[5])) if v[5] else '—'} |")
     for i in range(5): tot[i]+=v[i]
 L.append(f"| 合计 | | {tot[0]} | {tot[1]} | {tot[2]} | {tot[3]} | {tot[4]} |\n")
-L.append('【事实·计算】前 50 覆盖全部 17 个一级方向；前 10 分布在 9 个方向（D02 教学、D07 开发者工具各 2 项，D04、D08、D11、D12、D13、D17 各 1 项），没有一项是通用聊天助手。')
+n50=sum(1 for D in d if d[D][3]>0); t10={D:d[D][4] for D in d if d[D][4]>0}
+desc='，'.join(f"{D} {dname.get(D,'').split('（')[0]} {n} 项" for D,n in sorted(t10.items(),key=lambda x:(-x[1],x[0])))
+L.append(f"【事实·计算】前 50 覆盖 {n50} 个一级方向（共 17 个）；前 10 分布在 {len(t10)} 个方向（{desc}），没有一项是通用聊天助手。名次以修订后的 05 表为准（评分修订见 `research_notes/国奖开源作品调研与选题决策/F3_评分修订记录.md`）。")
 L.append('【推断·中】前 10 集中在“有公开基准或确定性校验器”的题（如编程测试、SQL 执行结果、跨域公开数据集、eBPF 可复现负载）。这是评分模型中“效果可验证性”“数据、授权与环境”“学期内交付能力”三项合计 35 分的直接结果，不说明其他方向价值更低；用户能接触真实用户（如校园、社区、农技站）时，需求分会上升，排名随之变化（见 `research_notes/国奖开源作品调研与选题决策/F2_排名解读与稳健性.md`）。\n')
 L.append('---\n\n# 第一部分　方向地图（原 E1）\n')
 L.append(body(N+'E1_方向地图与推导.md'))
