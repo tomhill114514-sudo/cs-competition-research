@@ -37,3 +37,25 @@ print('total',len(allrows),'core',len(core),'rest',len(rest),'dupIDs',[k for k,v
 c=collections.Counter((x['研究线'],x['证据等级归类']) for x in core); print('core by line/ev',dict(c))
 print('strict in core',sum(1 for x in core if x['严格开源归类']=='是'))
 print('core by 赛事', collections.Counter(x['赛事ID'][:4] for x in core))
+
+# ---- 应用人工修订（tools/人工修订.csv）并重写交付文件 ----
+import fnmatch
+ov=list(csv.DictReader(open(B+'tools/人工修订.csv',encoding='utf-8')))
+log=[]
+for o in ov:
+    for x in allrows:
+        pid=x['P编号']
+        if o['P编号'].endswith('*'):
+            if not (x.get('赛事ID','').startswith(o['P编号'][:-1]) and x['证据等级归类']=='A'): continue
+        elif pid!=o['P编号']: continue
+        if o['操作']=='替换AIpro':
+            for k in list(x.keys()):
+                if isinstance(x[k],str) and 'AIpro' in x[k]: x[k]=x[k].replace('AIpro',o['新值']); log.append((pid,k))
+        elif o['操作']=='设置': x[o['字段']]=o['新值']; log.append((pid,o['字段']))
+        elif o['操作']=='追加': x[o['字段']]=(x.get(o['字段'],'')+'；'+o['新值']).strip('；'); log.append((pid,o['字段']))
+core=[x for x in allrows if x['核心样本归类']=='是']; rest=[x for x in allrows if x['核心样本归类']!='是']
+core.sort(key=lambda x:x['P编号']); rest.sort(key=lambda x:x['P编号'])
+w(O+'02_获奖项目与仓库证据.csv',core); w(O+'02b_待核实及排除样本表.csv',rest)
+print('applied',len(log),'| core',len(core),'rest',len(rest))
+print('core ev',collections.Counter(x['证据等级归类'] for x in core))
+print('strict in core',sum(1 for x in core if x['严格开源归类']=='是'))
