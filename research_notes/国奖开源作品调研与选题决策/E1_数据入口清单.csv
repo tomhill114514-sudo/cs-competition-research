@@ -1,0 +1,59 @@
+﻿数据ID,名称,平台,链接,内容与规模,许可,访问状态,适用方向,隐私或合规注意,查阅日期
+DE01,C-Eval 中文多学科考试题,Hugging Face（ModelScope 有镜像）,https://huggingface.co/datasets/ceval/ceval-exam,中文多学科选择题；10K–100K,CC-BY-NC-SA-4.0（HF 与 ModelScope 一致）,已打开（HF API 数据卡）,D02 教学与学习；D05 文档/知识问答评测,非商用、相同方式共享；只用于评测,2026-12-20
+DE02,CMMLU 中文多任务理解,Hugging Face / ModelScope,https://huggingface.co/datasets/haonan-li/cmmlu,中文多学科选择题；10K–100K,HF 标 CC-BY-NC-4.0；ModelScope modelscope/cmmlu 标 Apache-2.0 —— 镜像冲突，以原发布方为准,已打开（HF API 数据卡）,D02；D05,按更严格的 CC-BY-NC-4.0 处理,2026-12-20
+DE03,GSM8K 小学数学应用题,Hugging Face,https://huggingface.co/datasets/openai/gsm8k,英文数学应用题；10K–100K,MIT,已打开（HF API 数据卡）,D02 解题/批改评测,—,2026-12-20
+DE04,NuminaMath-CoT,Hugging Face,https://huggingface.co/datasets/AI-MO/NuminaMath-CoT,数学题+思维链；100K–1M,Apache-2.0,已打开（HF API 数据卡）,D02,部分题源自竞赛，题源版权未逐条核实,2026-12-20
+DE05,HumanEval,Hugging Face,https://huggingface.co/datasets/openai/openai_humaneval,Python 函数级代码生成 164 题；<1K,MIT,已打开（HF API 数据卡）,D07 开发者工具,—,2026-12-20
+DE06,MBPP,Hugging Face,https://huggingface.co/datasets/google-research-datasets/mbpp,Python 入门编程题；1K–10K,CC-BY-4.0,已打开（HF API 数据卡）,D07；D02 编程教学,—,2026-12-20
+DE07,SWE-bench（含 Verified、Lite）,Hugging Face + GitHub,https://huggingface.co/datasets/princeton-nlp/SWE-bench,真实 GitHub issue→补丁；全集 10K–100K，Verified/Lite <1K,HF 卡未标许可；GitHub SWE-bench/SWE-bench 为 MIT（代码）；任务内容来自各开源仓库原许可,已打开（HF API 数据卡）,D07,运行评测需 Docker，笔记本可做 Lite 子集,2026-12-20
+DE08,LiveCodeBench code_generation_lite,Hugging Face,https://huggingface.co/datasets/livecodebench/code_generation_lite,按时间更新的编程题；<1K,标签仅写“cc”，具体版本未写——待核实,已打开（HF API 数据卡）,D07,题目来自竞赛平台，用于评测,2026-12-20
+DE09,CodeSearchNet,Hugging Face,https://huggingface.co/datasets/code-search-net/code_search_net,代码-注释对；1M–10M,other（各源仓库原许可）,已打开（HF API 数据卡）,D07 代码检索,许可随源仓库,2026-12-20
+DE10,The Stack v2,Hugging Face,https://huggingface.co/datasets/bigcode/the-stack-v2,大规模源代码；1B–10B,other；gated=auto（需同意使用条款）,已打开（HF API 数据卡）,D07（仅需要时抽样）,体量过大，学生团队只宜抽样；遵守条款与退出请求,2026-12-20
+DE11,ClassEval 类级代码生成,GitHub,https://github.com/FudanSELab/ClassEval,100 个类级 Python 任务,MIT,已打开（GitHub 元数据+README）,D07,—,2026-12-20
+DE12,Defects4J 真实缺陷库,GitHub,https://github.com/rjust/defects4j,Java 真实缺陷与测试基础设施,MIT,已打开（GitHub 元数据+README）,D07 测试/自动修复,需 Java 环境，笔记本可跑,2026-12-20
+DE13,Loghub 系统日志集,GitHub（HF 有非官方镜像）,https://github.com/logpai/loghub,16+ 类系统日志（HDFS、BGL 等）,GitHub 许可字段 NOASSERTION；README：研究/学术用途免费，需引用,已打开（GitHub 元数据+README）,D08 运维与可观测；D09 安全,仅研究用途；不要用于商业交付,2026-12-20
+DE14,JetBrains LCA commit message generation,Hugging Face,https://huggingface.co/datasets/JetBrains-Research/lca-commit-message-generation,diff→提交信息；1K–10K,Apache-2.0,已打开（HF API 数据卡）,D07,—,2026-12-20
+DE15,Spider Text-to-SQL,Hugging Face,https://huggingface.co/datasets/xlangai/spider,跨库 Text-to-SQL；1K–10K,CC-BY-SA-4.0,已打开（HF API 数据卡）,D10 数据分析与可视化；D08,—,2026-12-20
+DE16,BIRD mini-dev,Hugging Face,https://huggingface.co/datasets/birdsql/bird_mini_dev,含脏数据的 Text-to-SQL；1K–10K,CC-BY-SA-4.0,已打开（HF API 数据卡）,D10,—,2026-12-20
+DE17,nvBench 2.0 文本→可视化,Hugging Face,https://huggingface.co/datasets/TianqiLuo/nvBench2.0,自然语言→图表规格；1K–10K,卡片未标许可——待核实,已打开（HF API 数据卡）,D10,许可未明前仅作内部评测,2026-12-20
+DE18,ChartQA,Hugging Face,https://huggingface.co/datasets/HuggingFaceM4/ChartQA,图表问答；10K–100K,GPL-3.0（HF 标签）,已打开（HF API 数据卡）,D10；D03 图表无障碍,GPL 传染性：衍生数据需同许可,2026-12-20
+DE19,DocVQA（lmms-lab 镜像）,Hugging Face,https://huggingface.co/datasets/lmms-lab/DocVQA,文档图像问答；10K–100K,镜像标 Apache-2.0；原 DocVQA 条款未核实,已打开（HF API 数据卡）,D05 文档理解,以原发布方条款为准,2026-12-20
+DE20,DocLayNet 版面分析,Hugging Face,https://huggingface.co/datasets/ds4sd/DocLayNet,文档版面标注；10K–100K,other（原发布方条款未打开核实）,已打开（HF API 数据卡）,D05,—,2026-12-20
+DE21,OmniDocBench 文档解析基准,Hugging Face,https://huggingface.co/datasets/opendatalab/OmniDocBench,"1,651 页 PDF，10 类文档",卡片未标许可；README 写明仅研究用途、不可商用,已打开（HF API 数据卡）,D05,仅研究用途,2026-12-20
+DE22,CORD v2 收据 OCR,Hugging Face,https://huggingface.co/datasets/naver-clova-ix/cord-v2,收据图像+字段标注；1K–10K,CC-BY-4.0,已打开（HF API 数据卡）,D06 小微商户记账/票据,印尼收据，与中文票据有域差,2026-12-20
+DE23,VizWiz-VQA（lmms-lab 镜像）,Hugging Face,https://huggingface.co/datasets/lmms-lab/VizWiz-VQA,盲人拍摄照片+问题；10K–100K,镜像卡未标许可；原始许可需在 vizwiz.org 核实（该站未能打开）,已打开（HF API 数据卡）,D03 视障辅助,许可未核实前只作内部评测,2026-12-20
+DE24,RICO-Screen2Words,Hugging Face,https://huggingface.co/datasets/bevaya/RICO-Screen2Words,手机界面截图+摘要；10K–100K,CC-BY-4.0（镜像标注）,已打开（HF API 数据卡）,D03 界面无障碍；D07,镜像来源需追溯原论文发布,2026-12-20
+DE25,Mind2Web 网页任务,Hugging Face,https://huggingface.co/datasets/osunlp/Mind2Web,真实网站操作轨迹；1K–10K,CC-BY-4.0,已打开（HF API 数据卡）,D03 网页可达性；D11 政务/公共服务,—,2026-12-20
+DE26,Cooper Hewitt 替代文本,Hugging Face,https://huggingface.co/datasets/biglam/cooper-hewitt-alt-text,博物馆藏品 alt text；10K–100K,CC0-1.0,已打开（HF API 数据卡）,D03 替代文本生成评测,—,2026-12-20
+DE27,中文手语识别数据集（CSL 转载）,ModelScope,https://www.modelscope.cn/datasets/sorrymaker04/CSL_Dataset,中文手语视频（规模未读）,平台标 Apache-2.0；原始 CSL 数据集需向发布方申请——转载许可存疑,已打开（ModelScope API）,D03 听障沟通,不建议直接使用；先联系原发布方,2026-12-20
+DE28,CSL-Daily（HF 多个镜像）,Hugging Face,https://huggingface.co/datasets/WayenVan/CSL-Daily-HG,中文手语连续句子；10K–100K,镜像未标许可；原数据需申请——合规存疑,已打开（HF API 数据卡）,D03,不建议使用镜像,2026-12-20
+DE29,PlantVillage 植物病害,Hugging Face,https://huggingface.co/datasets/mohanty/PlantVillage,叶片病害图像；100K–1M,CC-BY-SA-3.0,已打开（HF API 数据卡）,D12 农业,实验室背景图像，与田间域差大,2026-12-20
+DE30,RDD2022 道路病害,Hugging Face + GitHub,https://huggingface.co/datasets/dronefreak/RDD2022,多国道路裂缝/坑槽；10K–100K,CC-BY-SA-4.0（HF 标签与 GitHub sekilab README 一致）,已打开（HF API 数据卡）,D13 城市设施巡检,人脸、车牌已模糊处理,2026-12-20
+DE31,VisDrone2019-DET 无人机视角,Hugging Face（Voxel51 镜像）,https://huggingface.co/datasets/Voxel51/VisDrone2019-DET,无人机图像检测；1K–10K,镜像标 CC-BY-SA-3.0，但卡片注明版权归天津大学 AISKYEYE、不可商用——标签与说明不一致,已打开（HF API 数据卡）,D13,按非商用处理,2026-12-20
+DE32,TT100K 交通标志（镜像）,ModelScope,https://www.modelscope.cn/datasets/Genius-Society/tt100k,中国交通标志检测,镜像标 CC-BY-NC-4.0,已打开（ModelScope API）,D13,非商用,2026-12-20
+DE33,火灾烟雾数据集（镜像）,Hugging Face,https://huggingface.co/datasets/Vertex-Test/FireSmokeDataset,火焰/烟雾图像；1K–10K,镜像标 Apache-2.0；原始来源未核实,已打开（HF API 数据卡）,D13 安防（拥挤方向，仅备用）,来源不明，答辩时需说明,2026-12-20
+DE34,跌倒/姿态分类,Hugging Face,https://huggingface.co/datasets/pat2echo/fall-detection-posture-classification,跌倒姿态图像；1K–10K,CC-BY-4.0,已打开（HF API 数据卡）,D04 适老,含人体图像；演示需自拍授权素材,2026-12-20
+DE35,TeleAntiFraud 电信诈骗,Hugging Face,https://huggingface.co/datasets/JimmyMa99/TeleAntiFraud,电信诈骗对话样本；1K–10K,Apache-2.0；gated=auto,已打开（HF API 数据卡）,D09 反诈,需同意条款；语音含合成/脱敏情况待读,2026-12-20
+DE36,Phishing 数据集,Hugging Face,https://huggingface.co/datasets/ealvaradob/phishing-dataset,钓鱼 URL/邮件/网页；10K–100K,Apache-2.0,已打开（HF API 数据卡）,D09,英文为主,2026-12-20
+DE37,CIC-IDS2017（HF 镜像）,Hugging Face,https://huggingface.co/datasets/rdpahalavan/CIC-IDS2017,网络流量入侵检测；超大,镜像标 Apache-2.0；原始 UNB 发布条款未打开,已打开（HF API 数据卡）,D09,以原始发布方条款为准，需引用,2026-12-20
+DE38,CAIL2018 法律判决,Hugging Face,https://huggingface.co/datasets/china-ai-law-challenge/cail2018,刑事案件事实与判决；1M–10M,unknown,已打开（HF API 数据卡）,D11 法律援助（谨慎）,许可未知；文书含当事人信息,2026-12-20
+DE39,CMB 中文医学基准,Hugging Face,https://huggingface.co/datasets/FreedomIntelligence/CMB,医学考试与临床题；<1K（卡片规模）,Apache-2.0,已打开（HF API 数据卡）,D14 健康信息（只做评测）,不得给出诊疗建议,2026-12-20
+DE40,Huatuo26M 测试集,Hugging Face,https://huggingface.co/datasets/FreedomIntelligence/huatuo26M-testdatasets,中文医疗问答；1K–10K,Apache-2.0,已打开（HF API 数据卡）,D14,同上,2026-12-20
+DE41,ShenNong 中医对话,ModelScope,https://www.modelscope.cn/datasets/xiaofengalg/ShenNong_TCM_Dataset,中医对话指令数据,平台标 Apache-2.0（平台许可字段可能为默认值）,已打开（ModelScope API）,D14（拥挤，不推荐）,医疗合规,2026-12-20
+DE42,PsyDTCorpus 心理咨询对话,ModelScope,https://www.modelscope.cn/datasets/YIRONGCHEN/PsyDTCorpus,心理咨询多轮对话,平台标 Apache-2.0（需核对论文发布许可）,已打开（ModelScope API）,D14 心理（高风险）,涉及心理危机，须有转介与免责设计,2026-12-20
+DE43,中文生活垃圾分类 garbage265,ModelScope,https://www.modelscope.cn/datasets/tany0699/garbage265,265 类垃圾图像,平台标 Apache-2.0,已打开（ModelScope API）,拥挤示例（不推荐）,—,2026-12-20
+DE44,学生课堂行为检测,ModelScope,https://www.modelscope.cn/datasets/xzx3382734818/student-classroom-behavior,课堂学生行为图像,平台标 Apache-2.0；采集授权未知,已打开（ModelScope API）,拥挤示例（不推荐）,含未成年人/学生人脸，隐私风险高,2026-12-20
+DE45,ElectricityLoadDiagrams 2011–2014（镜像）,Hugging Face,https://huggingface.co/datasets/sxj1024/electricity_load_2011_2014,370 户用电 15 分钟负荷；100K–1M,CC-BY-4.0（镜像标注；原 UCI 发布同为 CC BY 4.0【未核实】）,已打开（HF API 数据卡）,D15 能源与碳,—,2026-12-20
+DE46,Student Performance,Hugging Face,https://huggingface.co/datasets/DElmazi/Student_Performance,学生成绩与背景；1K–10K,CC-BY-4.0,已打开（HF API 数据卡）,D02 学业预警（仅方法验证）,葡萄牙中学数据，不能代表国内高校,2026-12-20
+DE47,IndustryCorpus2 30 类行业语料,ModelScope,https://www.modelscope.cn/datasets/BAAI/IndustryCorpus2,行业分类预训练语料,Apache-2.0,已打开（ModelScope API）,D05 行业知识库,体量大，只抽样,2026-12-20
+DE48,T2Retrieval 中文检索,Hugging Face,https://huggingface.co/datasets/mteb/T2Retrieval,中文段落检索；100K–1M,Apache-2.0（mteb 版；C-MTEB 版未标）,已打开（HF API 数据卡）,D05 RAG 检索评测,—,2026-12-20
+DE49,农业病虫害命名实体,ModelScope,https://www.modelscope.cn/datasets/kisskissMardy/CropDiseaseNer,病虫害 NER 文本,平台标 Apache-2.0,已打开（ModelScope API）,D12,规模与质量未读,2026-12-20
+DE50,方言语音样例（数据堂）,ModelScope,https://www.modelscope.cn/datasets/DatatangBeijing/997Hours_WuhanDialectSpeechDataByMobilePhone,武汉方言语音样例（全集为商业数据）,平台标 Apache-2.0，但属商业数据样例——许可存疑,已打开（ModelScope API）,D04 适老语音,不要依赖；只作样例,2026-12-20
+DE51,Common Voice 17.0（HF）,Hugging Face,https://huggingface.co/datasets/mozilla-foundation/common_voice_17_0,多语种朗读语音,HF 卡片无许可与说明（可能已迁移）——待核实,已打开（HF API 数据卡）,D04；D03,待核实前不用,2026-12-20
+DE52,地方政府公共数据开放平台（243 个）,各省市平台（如 data.sh.gov.cn、data.beijing.gov.cn、opendata.sz.gov.cn）,https://data.sh.gov.cn,截至 2024-07 共 243 个地方平台、有效数据集 37 万余个（复旦开放数林报告，仅搜索摘要）,各平台开放协议（未打开）,不可访问（网络策略拒绝）；数字为仅搜索摘要,D11 公共服务与政务；D13；D15,遵守平台协议，注明来源；部分需注册申请,2026-12-20
+DE53,国家统计局统计公报/数据库,stats.gov.cn,https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html,宏观人口、经济统计,政府公开信息（条款未打开）,仅搜索摘要（主机不在白名单）,D04；D10,—,2026-12-20
+DE54,GitHub REST/Search API,GitHub,https://docs.github.com/rest,仓库、issue、PR、提交元数据,GitHub 服务条款；仓库内容按各自许可,已打开（本环境 gh 可用，有速率限制）,D07；D08,不抓取个人联系方式,2026-12-20
+DE55,WebAIM Million 年度报告,webaim.org,https://webaim.org/projects/million/2025,百万网站首页自动检测无障碍错误统计,报告公开（数据许可未核实）,仅搜索摘要（主机被拒）,D03,只引用统计，不当作数据集,2026-12-20
+DE56,Stack Overflow Developer Survey 2025,survey.stackoverflow.co,https://survey.stackoverflow.co/2025/ai,开发者 AI 使用与信任调查,未打开核实,仅搜索摘要,D07,—,2026-12-20
+DE57,上海话对话语音,Hugging Face,https://huggingface.co/datasets/TingChen-ppmc/Shanghai_Dialect_Conversational_Speech_Corpus,上海话对话语音；1K–10K,卡片未标许可——待核实,已打开（HF API 数据卡）,D04,待核实前不用,2026-12-20
+DE58,教育/校园自采数据（课表、教务通知、学生访谈）,团队自建,—,需团队自采：公开课表、学院通知、≥5 名用户访谈与任务记录,自有；需知情同意,自建（无需外部授权）,D01 校园；D02,去标识化；不采集学号、人脸；问卷注明用途,2026-12-20
