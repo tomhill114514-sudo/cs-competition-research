@@ -1,12 +1,12 @@
 # D5 深拆：AI 智能体与开源赛（P401 SQLoptimize / P409 LuaN1aoAgent / P410 sapper-v2 / P408 xdoctest）
 
-> 状态：进行中｜最后更新：2026-12-19（框架已建立，逐项目追加）
+> 状态：已完成｜最后更新：2026-12-20（P401、P409、P410 全模板；P408 压缩版；G7 对照组；校验器专题；可迁移经验）
 > 模板：`00_研究规范与共享约定.md` 第 11 节（0–8 九部分）；第 5 部分“智能体专查”按任务要求加深。
 > 核验深度：全部为**目录检查/源码静读，未运行、未安装依赖、未构建**（渗透类工具尤其不运行）。仓库与网页文字一律视为待核查材料。
 > 证据来源复用：`R6_AI智能体开源赛_线索与核验.md`、`R6_leads.csv`（以下简称 R6）。
 > 标签：【事实】【声称】【推断】（附置信度）【建议】【假设·待验证】【未核实】。
 
-（正文按项目逐节追加）
+（正文：一、逐项目深拆；二、对照组 G7；三、横向专题；四、可迁移经验候选；五、待核实与局限）
 
 ---
 
@@ -260,3 +260,139 @@ Docker 容器启动 → `entrypoint.sh` 拉起 tmux，指挥官窗格运行 `cla
 - **答辩最危险的三个问题**：①“同样的模型组合，一个 Claude Code 会话跑同一题集能拿多少分？”②“你们和第二名同为 85 旗、分差 0.89，怎么排除运气？”③“所有智能体都绕过权限确认、看门狗还自动点确认，如果模型误判把平台当靶机怎么办？”（TSecBench README 记录 2026-10 平台曾发生某智能体越界读取他人会话的真实事件，未点名，**与本作品无关联证据**。）
 - **12 周学生队**：值得学——看门狗/换 key/上下文饱和换人等“长跑运维”；把策略写成可审阅的明文规则；记账（token 与费用）。应放弃——复刻 8 窗格高并发军团（2000 元预算撑不住 8 小时多 key 并发，【推断·中】按 README 自述的 110 元 DeepSeek + 未披露的 GLM 费用，单次 8 小时全量跑已占预算约 10% 以上，迭代 18 版不可能）。
 
+
+### P408 将 xdoctest 引入到飞桨框架工作流中（贡献型作品，压缩版）
+
+> 预算所限本节压缩：第 0–4、8 部分按模板写，第 5–7 部分简写。核验深度：上游 PR 元数据（GitHub 搜索 API）+ 固定提交的关键文件静读（raw.githubusercontent.com 下载），**未运行**。
+
+#### 0. 基本信息
+- **赛事**：C13 第六届 CCF 开源创新大赛（博客称“中国软件开源创新大赛”）· 飞桨赛题（开源任务），决赛 2023 年西安。
+- **原始奖名**：一等奖（飞桨赛题内）。**证据等级 A**（赛题方博客）：[PFCCLab｜飞桨开源社区参加中国开源软件创新大赛剪影｜2023-10-25](https://github.com/PFCCLab/blog/blob/0bdcb37eb3bb812ad5b6b402fa2d19b019c5f5a8/src/posts/xian-event.md)（“一等奖：@megemini”“@megemini 在做《将 xdoctest 引入到飞桨框架工作流中》的项目答辩”；同赛题二等奖 3 人、三等奖若干）（查阅 2026-12-19）。博客所链《第六届 CCF 开源创新大赛决赛结果通知》（微信）未打开。【推断·中】这是飞桨赛题内部的奖级，个人参赛（博客只列 GitHub 账号）。
+- **仓库/匹配**：成果直接合入 [PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle)；Tracking Issue [#54705](https://github.com/PaddlePaddle/Paddle/issues/54705)“赛题五：将 xdoctest 引入到飞桨框架工作流中”由同一账号于 2023-06-16 创建（R6 已核）。匹配**强**。
+- **许可**：Apache-2.0（Paddle 上游）。
+- **版本**：本人 2023 年相关已合入 PR（GitHub 搜索 API，`author:megemini xdoctest`，17 条命中中挑出 2023 年的 xdoctest 主线）：#55295“Paddle 代码 CI 中引入 xdoctest 检查”（合入 2023-07-18，提交 `26fba07cc58d2c2dc178ecc4c311306e1228fdbb`）→ #55811/#55912 指令转换与全局执行 → #56400“利用 multiprocessing 对 xdoctester 进行环境隔离”（2023-08-23，`ea4182d76cc13a68a143d8aba86c6829f12fc41b`）→ #56573“不再兼容旧格式示例代码”（2023-08-25）→ #57421/#57578 坏语句/坏依赖检查（2023-09）→ #57670、#58617 批量把剩余示例改为 Google 风格（2023-09~11）；2024 年同一作者继续做“CI 中引入 mypy 检查 docstring 示例代码类型”（#63901）等。【事实，搜索 API 元数据】决赛（2023-10）前的核心提交即上述 2023-07~09 系列。
+
+#### 1. 用户与问题
+- **用户**：飞桨框架开发者与文档读者。API 文档里的“示例代码”常常过期、跑不通，旧工具（`tools/sampcd_processor.py`）只抽代码执行、不比对输出。
+- **最难的一步**：在**数千个 API**、CPU/GPU 不同环境、浮点精度与设备字符串（`Place(gpu:0)`）差异下，既要执行示例又要比对期望输出，还不能拖慢 CI、不能让示例之间互相污染全局状态。
+- **一句话**：让飞桨文档里的每段示例代码在每次提交时都被真正跑一遍、并检查输出对不对。
+
+#### 2. 端到端链路
+PR 提交 → CI 按 API 签名 md5 找出**增量 API**（`get_incrementapi`）→ 抽取 docstring 中 Google 风格代码块 → `Xdoctester` 把 `# doctest:` 指令转成 xdoctest 指令、解析 `timeout` 指令 → 每个 API 的示例在**独立子进程**中执行（默认 10s 超时）→ 输出比对时对 Tensor `Place` 与浮点精度做归一化 → 汇总成功/跳过/超时/失败并以退出码让 CI 失败。结果被真实采用：合入主干并持续运行（2024 年作者又在此基础上加 mypy 检查）。
+
+#### 3. 源码证据（固定提交）
+1. **CI 引入点**（#55295，`26fba07`）：新增 [tools/sampcd_processor_xdoctest.py@26fba07](https://github.com/PaddlePaddle/Paddle/blob/26fba07cc58d2c2dc178ecc4c311306e1228fdbb/tools/sampcd_processor_xdoctest.py)（285 行）与公共工具 [tools/sampcd_processor_utils.py@26fba07](https://github.com/PaddlePaddle/Paddle/blob/26fba07cc58d2c2dc178ecc4c311306e1228fdbb/tools/sampcd_processor_utils.py)（633 行，含 `DocTester` 基类、`TestResult`、`TEST_TIMEOUT`、增量 API 计算、代码块抽取、`run_doctest()`）。
+2. **输出比对的确定性处理**（`ea4182d`）：`_patch_tensor_place()` 把 `Place(gpu:0)` 等统一替换为 `Place(cpu)` 再比对 — [sampcd_processor_xdoctest.py#L72-L97](https://github.com/PaddlePaddle/Paddle/blob/ea4182d76cc13a68a143d8aba86c6829f12fc41b/tools/sampcd_processor_xdoctest.py#L72-L97)；`_patch_float_precision()` 按指定位数比较浮点 — [#L99-L171](https://github.com/PaddlePaddle/Paddle/blob/ea4182d76cc13a68a143d8aba86c6829f12fc41b/tools/sampcd_processor_xdoctest.py#L99-L171)；`TimeoutDirective` 解析示例级超时指令 — [#L183-L220](https://github.com/PaddlePaddle/Paddle/blob/ea4182d76cc13a68a143d8aba86c6829f12fc41b/tools/sampcd_processor_xdoctest.py#L183-L220)。
+3. **进程级隔离**（#56400，`ea4182d`）：`Xdoctester._execute_xdoctest()` 用 `multiprocessing` 的 `Process(daemon=True)` + `Queue` 为每个 API 起子进程、`join(timeout)` — [sampcd_processor_xdoctest.py#L380-L406](https://github.com/PaddlePaddle/Paddle/blob/ea4182d76cc13a68a143d8aba86c6829f12fc41b/tools/sampcd_processor_xdoctest.py#L380-L406)；`print_summary()` 分类汇总成功/跳过/无代码/超时/失败 — [#L439-L520](https://github.com/PaddlePaddle/Paddle/blob/ea4182d76cc13a68a143d8aba86c6829f12fc41b/tools/sampcd_processor_xdoctest.py#L439-L520)。
+4. **测试**：同系列 PR 为工具本身加了单测（如 2024 年 #65905“在 Paddle/test 中增加 Paddle/tools 的单测”）；2023 年版本的单测文件未逐一核对【未核实】。
+
+#### 4. 技术贡献证实
+- **朴素方案**：旧 `sampcd_processor.py` 只执行示例、不校验输出；**成熟开源方案**：Python 标准库 `doctest`、第三方 `xdoctest`（团队采用后者）；**作者方案**：在 xdoctest 上做框架适配（设备/精度归一化、指令转换、进程隔离、增量 API、CI 集成），并组织社区把存量示例批量迁移为 Google 风格（#57670、#58617 等任务清理）。
+- **测量**：未见“发现多少个错误示例/误报率/CI 增加多少时间”的公开统计【未见测量】；最强证据是**被上游合入并持续使用**（第三方维护者审核通过）。可补做：统计 2023-07 前后因示例失败被拦下的 PR 数、CI 耗时变化。
+
+#### 5–7. 智能体专查 / 演示 / 评分（简写）
+- **智能体专查：不适用**（无 LLM、无智能体）。作为对照组价值：它是“**确定性校验器**”的纯形态——用执行+输出比对来检验文档声称，与 P401 用证明器检验 LLM 改写同构；且零 API 成本。
+- **演示**：答辩照片可见（博客）；答辩视频未找到。源码可支持的演示：故意改坏一个 API 示例输出 → CI 红灯 → 修复 → 绿灯。
+- **评分**：飞桨赛题评分细则未打开【未核实】。【推断·中】贡献型赛题的“结果”天然可验证（PR 合入、Issue 进度），评委易判断完成度。
+
+#### 8. 反面拆解
+- **最小可证明价值**：一个 PR 把 xdoctest 接进 CI 并修掉若干真实错误示例。
+- **最大短板**：成果分散在十余个 PR，缺统一的效果统计；个人赛，难以体现团队分工。
+- **难以复制的资源**：几乎没有——只需熟悉上游代码与社区沟通（但需要上游维护者愿意审核合入，这依赖赛题方配合）。
+- **答辩危险问题**：①“比 Python 自带 doctest 多做了什么？”②“设备/精度归一化会不会掩盖真实错误？”③“上线后拦下了多少真实问题？”
+- **12 周学生队**：**最值得学的低成本路线**——贡献型赛题几乎零算力与 API 费用，成果可被第三方（上游维护者）验证；应放弃——只提交格式化类 PR 而无核心机制。
+
+
+---
+
+## 二、对照组
+
+### G7 腾讯 AI 攻防赛：sapper-v2 vs LuaN1ao vs 其他公开作品
+
+**可比性说明**：同一赛事系列（C21g）但三届赛制、题集、模型生态都不同，**跨届名次不可直接比**；同届可比的只有首届（LuaN1ao #3、tinyctfer #4、CHYing #9、newmapta #15、CyberStrikeAI #17）。首届第 1 名、第三届决赛一等奖（alkaerr）均未找到开源代码。资源仓官方身份未独立核实（见 P409）。
+
+**共同要求（据可读材料）**
+- 全自动、严格限制人工渗透操作，按 flag 计分（资源仓）【事实，资源仓】。
+- 首届：题目来自 XBOW benchmark，“每天挑战时间段内随机切换题目”；第二届：四个赛区闯关、题目固定，按“解题名次”增减分值（第 1 名 +20% …… 第 31 名及以后 −80%，看提示扣 10%）——[yhy0｜CHYing-agent README@0d2ee81](https://github.com/yhy0/CHYing-agent/blob/0d2ee81fa783caf119cde1423e390552e32561c0/README.md#L12-L40)【声称，参赛者转述，查阅 2026-12-19】。
+- 第三届线上赛：TSecBench 托管，50 题/100 flag、8 小时、仅 1 次评测、排名“得分→有效耗时→token 量”（sapper-v2 `docker/ENV.md` 转述；题集规模与 TSecBench README 吻合）。
+- 主办方方向：TSecBench 把“以边界评估风险（越界）”列为三维评测之一，并记录 2026-10 某智能体越界读取他人 LLM 会话的真实事件【事实，[TSecBench README](https://github.com/Yeti-791/TSecBench)，未点名智能体】。
+
+| 维度 | sapper-v2（三届线上 #1） | LuaN1aoAgent（首届 #3，广州大学） | tinyctfer（首届 #4，企业队 ChainReactors） | CHYing-agent（首届 #9；二届第 60） | Cairn（二届 #3，唯一 AK） |
+|---|---|---|---|---|---|
+| 核心架构 | 指挥官/将军/侦察兵/士兵，tmux 拼接多个 Claude Code/Codex 会话；看门狗零策略 | Planner-Executor-Reflector + 任务 DAG + 因果图（L0 Python；L2 TS 重写） | **99 行 Python**：在沙箱容器里启动 Claude Code（SubAgent 提示词），`--dangerously-skip-permissions --print` 解题 — [tinyctfer.py@11881fa](https://github.com/chainreactors/tinyctfer/blob/11881fae68ef7740f362e9a7a58e5003cdb3df7e/tinyctfer.py#L32-L99) | Claude Agent SDK + MCP，多个“Compiler”编排（R6 目录检查） | 黑板 + 平等 Worker，Fact-Intent 图（R6；sapper-v2 致谢称其历史记录做法给了启发） |
+| 状态/记忆 | 每题事实-意图图（JSON 原子写）+ 交接文档 | 双图（L2 SQLite 持久化） | Claude Code 自身上下文 + 工作目录 | 未细看 | 共享图 |
+| 权限/范围 | 全部 bypass + 看门狗自动点确认；范围仅提示词 | L0 无隔离；L2 scope 代码校验 + 容器网络沙箱 | 容器边界（“Provide AI maximum freedom within safe container boundary”）| 未细看 | 未细看 |
+| 失败恢复 | 重试/换 key/崩溃重启/上下文饱和换人/到点交卷 | 重试 3×5s、步数上限、强制重规划；L0 无全局预算 | 比赛版调度代码未公开（README：“任务并行、题目优先排序、多次失败后提示词动态变换、hint 获取策略、LLM 和 Agent switch”）【声称】 | 未细看 | 未细看 |
+| 公开效果证据 | 比赛分 80.18 vs 79.29（同 85 旗）；token 10.3 亿 vs 45 亿；赛后自测 BCTF 82.55 | **唯一有消融**：XBOW 104 题 90.4% vs ReAct 51.9%（trace 复算；README 写 59.6%） | 名次；无评测 | 赛前自测 XBOW 104 题约 57%（GLM-5）【声称，README#L141】 | README 54/54 AK；资源仓“7692 元成本” |
+| 成本证据 | DeepSeek 约 110 元 + GLM 未披露，约 2.4 元/旗【声称】 | 全套 104 题 190.65 元（trace 复算） | 无 | README 有“成本与模型”一节（未细读） | 7692 元【资源仓】 |
+| 比赛版本可见性 | 赛后标签 v18-champion（发布时 hook 不可用） | 不可见（首提交晚于比赛，后重写） | README 明说“不是比赛原版” | 赛后持续开发，比赛版不可单独定位 | 赛后整理，无标签 |
+
+（newmapta #15：CrewAI 层级多 Agent，`max_iter=8/25`，无许可；CyberStrikeAI #17：Go、集成 100+ 工具、约 9k 星——见 R6。）
+
+**结论**
+- 【事实】同届（首届）中，**99 行“容器里跑 Claude Code”的 tinyctfer 排第 4，仅次于复杂 P-E-R 架构的 LuaN1ao（第 3）**；集成 100+ 工具、约 9k 星的 CyberStrikeAI 排第 17。——前者是“技术简单但结果好”，后者是“功能丰富（与人气）却名次一般”的标注案例。
+- 【事实】四类作品里，只有 LuaN1ao 公开了“结构化智能体 vs ReAct 单智能体”的受控对照（且消融表与 trace 不一致）；sapper-v2、tinyctfer、Cairn 都没有“去掉多智能体/去掉编排”的对照。
+- 【推断·中】从可读材料看，名次更直接受**基座模型能力与并发额度**（sapper 自述 GLM 并发是“最稀缺资源”、CHYing 自述用 GLM-5 比用 Claude/GPT 的选手慢）、**长跑运维**（崩溃重启、换 key、到点交卷）和**速度**（赛制按名次衰减/按耗时排序）影响，而不是“几个智能体”。替代解释：样本少、跨届不可比、闭源的头名作品可能有不同结论。置信度中。
+- 【推断·中】越界风险随“多会话 + 全权限绕过”放大：sapper 的范围约束只在提示词，LuaN1ao 到 v2 才把 scope 写成代码；主办方已出现真实越界事件并把“边界”纳入评测——后续届次“合规可控”可能成为显性得分项。
+- **收尾问题**：如果评委知道“一个 Claude Code 会话放进容器就能拿首届第 4”，你们的多智能体结构要用哪一项**同模型、同预算、同题集**的实验，证明它多拿了分、少花了钱或更不越界？
+
+---
+
+## 三、横向专题：LLM 输出之后的确定性校验器（deterministic validator）
+
+| 作品 | 生成器（LLM 产出什么） | 校验器 | 校验器类型 | 校验失败时 | 观察到的缺口 |
+|---|---|---|---|---|---|
+| P401 SQLoptimize | 改写后的 SQL | SQLSolver（Z3，Java 子进程，60s） | 形式化证明（语义等价） | NEQ 原因回喂 LLM 修复，≤2 次/方案；证明器出错→**LLM 判等价** | ① 降级到 LLM 时报告不标注；② `fix_sql` 修复后的 SQL 不再过证明器；③ 无 schema 时 TPC-H 列一律 VARCHAR(255) |
+| P408 xdoctest | （无 LLM）人写的文档示例 | 子进程执行 + 输出比对（设备/浮点归一化，10s 超时） | 执行型 oracle | CI 失败，人修 | 归一化规则可能掩盖真实差异 |
+| P409 LuaN1ao L2 | 漏洞/利用/驳回假设节点 | `validateGraphDelta()` 要求 evidenceRefs | 结构型（只查“有没有证据引用”，不查证据真伪） | 抛错拒写 | L0（比赛期附近）只有“边端点存在”校验；证据内容本身仍由 LLM 判断 |
+| P410 sapper-v2 | 结论、flag | ① 图写入时的确认/归属检查；② **平台 `submit_flag` 返回**（外部 oracle）；③ 指挥官巡检 `recorded` flag | 外部 oracle + 写侧守卫 | 指挥官催交；到点兜底补交 | 确认门在运行时被 bypass/自动点击；“范围”无校验器 |
+| 赛事平台本身 | — | flag 判定、TSecBench 越界审查 | 外部 oracle | 扣分/排查 | 2026-10 越界事件说明只验“结果”不够，还要验“过程” |
+
+**要点**【推断·高，基于上表源码证据】
+1. 渗透赛之所以适合“多轮试错”的智能体，是因为 flag 提交是**廉价、确定的外部 oracle**；SQL 改写赛题没有现成 oracle，P401 的关键贡献就是**自己接了一个**（证明器）。选赛题时先问：结果能否被机器确定地判对？
+2. 校验器要**独立于生成器**：P401 的“证明器判不了就让同一个 LLM 判”破坏了独立性；正确做法是标为“未验证”，或换另一种确定性手段（小数据实例上差分执行）。
+3. **所有改动输出的路径都必须回到校验器**：P401 的 `fix_sql → get_costs` 是反例，改一条边即可修复。
+4. **结果里写明“谁验证的”**（provenance）：证明器 EQ / 差分执行一致 / LLM 认为等价 / 未验证，分别计数并报告“校验覆盖率”。
+5. 校验器只能验它看得见的东西：LuaN1ao 只验“有证据引用”、sapper 只验“flag 对不对”，都不验“是否越界”。在攻防类作品里，范围（scope）也应有代码级校验器（目标 IP/CIDR 白名单 + 出站网络规则），而不是只写在提示词里。
+- **可补做的实验**【建议】：对 P401 类系统，在 TPC-H 22 + TPC-DS 99 条上报告“证明器可判定率、LLM 兜底率、兜底样本中差分执行发现的不等价数”。这是评委最可能追问、且 3 人队一周内能做完的实验。
+
+---
+
+## 四、可迁移经验候选（3 人、笔记本、约 2000 元 API）
+
+1. **“LLM 生成 + 独立确定性校验器 + 有界重试 + 标注验证来源”**
+   - 案例：P401（SQLSolver 闸门，`max_iterations=2`）、P408（执行比对）；反例细节：P401 的 LLM 兜底与 `fix_sql` 绕过。
+   - 支持证据：P401 获 C14 赛项一等奖（A 级），赛题原文要求“100% 保证语义不变”。
+   - 适用：C14 开放原子各类“改写/生成+可验证”赛项、软件测试类赛、代码生成类赛。
+   - 局限：一等奖与校验器之间的因果关系未经证实（评审细则不公开，决赛仅 5 队）；校验器常只覆盖子集。
+   - 一周动作：选定赛题后第 1 天先找/写校验器，跑 20 个样例测“可判定率”，再决定 LLM 的角色。
+2. **先建单智能体基线与消融，再谈多智能体**
+   - 案例：P409（ReAct 51.9%/README 59.6% vs 完整 90.4%，唯一受控对照）；tinyctfer（99 行单会话，首届第 4）；P410（无单智能体对照，冠军分差 0.89）。
+   - 适用：所有“智能体”赛与答辩。
+   - 局限：P409 的对照为自测、n=1、题集公开（首届赛题即来自 XBOW，存在泄露与调参风险）。
+   - 一周动作：用同一模型在 20 道公开题上跑“单次调用 / 单智能体 / 你的结构”三组，每组 2–3 次，记成功率、墙钟、元。
+3. **把成本与逐任务 trace 当成交付物**
+   - 案例：P409 提交了 104×4 个 `metrics.json`（可被他人复算，本次复算即发现消融表不一致）；P410 赛制把 token 量列为排序键；Cairn 资源仓公开“7692 元”。
+   - 预算参照【声称/复算】：P409 用 DeepSeek-V3.2 跑完 104 题约 190 元——2000 元约可做 10 次全量实验；P410 自述 8 小时 DeepSeek 部分约 110 元（GLM 未披露）。
+   - 一周动作：所有 LLM 调用走同一个记账封装（模型、token、元、耗时、任务 ID），每次实验落 JSON。
+4. **权限与授权范围写进代码，不写在提示词里**（攻防/执行类作品）
+   - 案例：P409 L2 `scope.ts`（AI 推断的范围必须在 `--goal` 中字面出现）、容器 `--cap-drop ALL`；反例：P409 L0 宿主机 `shell=True`、P410 全部 bypass + 自动点确认、范围仅提示词；TSecBench 2026-10 越界事件。
+   - 适用：C21g 类攻防赛、C09 信安作品赛、任何会执行命令的 Agent。
+   - 局限：比赛平台已提供隔离时，代码级范围校验未必加分（首届是否计“越界”未知）。
+   - 一周动作：容器化执行 + 目标白名单 + 出站规则 + 高危命令人工确认（演示时可展示“拦截了一次越界”）。
+5. **贡献型赛题是低成本、结果可被第三方验证的路线**
+   - 案例：P408（PR 合入 Paddle 主干，A 级一等奖，几乎零算力与 API 费用）。
+   - 适用：C13 CCF 开源创新大赛开源任务赛道、C14 飞桨等贡献赛项。
+   - 局限：依赖上游维护者审核节奏；个人化，团队分工难体现；需提前熟悉社区。
+   - 一周动作：在目标上游找带 Tracking Issue 的赛题，先合入 1 个小 PR 建立信任。
+
+---
+
+## 五、待核实与局限
+- 腾讯赛资源仓（Yeti-791/Tsec-Hackathon、TSecBench）维护者官方身份未独立核实（zc.tencent.com 打不开）；P409/P410 的 A\* 依赖它。
+- 未打开：微信文章（sapper-v2 架构解读与决赛复盘、首届长亭复盘、CHYing 等）、B 站答辩视频、competition.openatom.tech、GitLink/CCF 结果通知、Cloudflare 博客。
+- P401 决赛提交材料（量化结果）未公开；SQLSolver 对该作品样例的可判定率未知。
+- P409 比赛时版本不可见；L0 为最近公开版本。P409 消融表与 trace 不一致的原因未知（可能 README 来自另一轮运行）。
+- P410 标签晚于比赛；第三届 token 报表未找到；作者团队是否含学生未知；SapperLens 未细看。
+- P408 只核了 2 个固定提交的关键文件与 PR 列表，未统计实际拦截的错误示例数。
+- 全部代码**未运行**；所有准确率/成本数字均为作者自述、主办方资源仓口径或本人对已提交 JSON 的静态复算，已逐条标注。
