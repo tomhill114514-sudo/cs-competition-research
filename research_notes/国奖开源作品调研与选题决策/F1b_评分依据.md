@@ -1,6 +1,6 @@
 # F1b 候选评分依据（后半批 32 项）
 
-状态：进行中；最后更新：2026-12-20（会话内逐批追加）
+状态：**已完成**（32/32 项已评分，无未评分 ID）；最后更新：2026-12-20
 
 > 评分口径：00_研究规范 §12（0/3/5 锚点；未知项给保守分进入总分 + 区间；置信度 高/中/低；单人/实验室情景重打三项）。本文件**只逐项打分，不计算总分、不排名**（总分由协调者用公式计算）。
 > 标签：【事实】已打开原始材料核实；【声称】作者/README/宣传自述；【推断】研究者推理；【假设·待验证】；【未核实】。
@@ -158,3 +158,72 @@
 - **核验**：【仅搜索摘要】GB/T 36114-2018《政务服务中心进驻事项服务指南编制规范》被重庆 DB50/T 957.4—2019 引用；广东有 DB44/T 办事指南要素标准（[重庆市｜渝快办工作规范](https://www.cqcs.gov.cn/zwgk_164/fzzfjs/zfznyfqmlx/202306/P020200320344992570170.pdf)，未打开）。
 - 需求 3；赛道 3；差异 3；技术 2.5；数据 3；交付 4；验证 3.5；演示 2.5；后续 3。**置信度：低**。
 
+## 第 6 批（K137、K144、K152、K158、K164）
+
+### K137 农药标签拍照→安全间隔期与用量核对
+- **检索**：GitHub `农药 标签 识别`（0）、`pesticide label OCR`（2）；WebSearch“农药标签二维码管理规定 农业部公告第2579号”。
+- **核验**：【仅搜索摘要】农业部第2579号公告《农药标签二维码格式及生成要求》：QR/DM 码，内容含追溯网址与32位单元识别代码（含登记证号后6位），扫码应能识别农药名称、登记证持有人；2018-01-01 起须标注；2025-09 有修订征求意见（企业文章，未核实）（[UNEP LEAP｜MoA Announcement 2579](https://leap.unep.org/en/countries/cn/national-legislation/ministry-agriculture-announcement-2579-announcement-concerning)）。【事实】AgriShield-AI、AgriScan 两个英文标签 OCR 原型（★0）。
+- **被质疑点**：“这不就是扫二维码吗”→ 设计应改为“二维码/登记证号为主入口，核对用户拟用作物+剂量是否在登记范围”。
+- 需求 3；赛道 3；差异 2.5；技术 3；数据 3；交付 3.5；验证 3.5；演示 4；后续 3。**置信度：中**。
+
+### K144 检测模型跨域鲁棒性体检工具
+- **检索**：GitHub `object detection robustness benchmark corruption`（7）、`repo:bethgelab/imagecorruptions`；HF API `dronefreak/RDD2022`。
+- **核验**：【事实】imagecorruptions Apache-2.0 ★485；Validron robustness workflow（MIT）；VOC-DetC。【事实】RDD2022 HF 镜像 cc-by-sa-4.0、10K–100K，卡片自述“Unofficial redistribution……4-class YOLO export”。
+- 需求 3；赛道 3；差异 2；技术 3.5；数据 4；交付 4；验证 4；演示 3；后续 3.5。实验室有 GPU 可覆盖更多权重 → 数据/技术 4.5/4。**置信度：中**。
+
+### K152 心理求助分流回复的安全评测框架
+- **检索**：GitHub `mental health LLM safety benchmark crisis`（3）、`心理 危机 大模型 安全 评测`（0）；ModelScope API `YIRONGCHEN/PsyDTCorpus`。
+- **核验**：【事实】ModelScope 返回 License “Apache License 2.0”、Downloads 23532（描述提及 SoulChat、CPsyCoun、EmoLLM 等同类工作）。【事实】英文同类：mental-health-over-refusal-bench（Apache-2.0）、mindguide、mindguard-Ai。【事实】R1：C28 2026 第二届作品赛含开放式自主命题，本专科≤4 人。
+- 需求 3；赛道 3.5（最新规则 2026，有开放命题）；差异 2.5；技术 3；数据 3；交付 3；验证 4；演示 3；后续 3.5。**置信度：中**；前提：心理专业审核落实，否则按 E2 淘汰。
+
+### K158 宿舍/楼宇用电异常检测与节能建议
+- **检索**：GitHub `building energy anomaly detection dataset`（7）；HF API `sxj1024/electricity_load_2011_2014`。
+- **核验**：【事实】DE45 镜像 cc-by-4.0、100K–1M，卡片称源自 UCI（UCI 原页未打开）；【事实】samy101/lead-dataset“Large-scale annotated dataset for Energy Anomaly Detection in commercial buildings”（★13，许可字段 none）——可替代“注入异常”的真实标注备选。
+- 需求 3；赛道 3；差异 2；技术 3；数据 3.5；交付 4；验证 3.5；演示 3；后续 3。**置信度：中**。
+
+### K164 古文自动标点+不确定处标注
+- **检索**：GitHub `repo:jiaeyan/Jiayan`、`古文 自动标点`（1）；HF `classical chinese punctuation`、`wenyanwen`、`guwen`；WebSearch“古籍自动标点 在线工具 识典古籍 吾与点 古籍酷 自动断句”。
+- **核验**：【事实】Jiayan MIT ★689（最后推送 2021-11-02）；guji-reader-py（AI 自动标点）。【仅搜索摘要】古籍自动标点研究：CCL 2024 论文报告《左传》断句 91.72%（[ACL Anthology｜2024.ccl-1.64](https://aclanthology.org/2024.ccl-1.64.pdf)）；识典古籍为北大—字节古籍平台，其自动标点功能未在摘要中确认。【事实】HF 文言镜像多为个人上传（MIT/Apache 自标），原始来源与现代点校本著作权均未核实。
+- 需求 3；赛道 3；差异 2.5；技术 3.5；数据 3；交付 3.5；验证 4；演示 3.5；后续 3.5。**置信度：中**。
+
+## 第 7 批（K171、K175）
+
+### K171 提示注入用例生成与防护评测
+- **检索**：GitHub `repo:ethz-spylab/agentdojo`、`repo:promptfoo/promptfoo`、`repo:NVIDIA/garak`；HF `prompt injection chinese`、`prompt-injection`。
+- **核验**：【事实】AgentDojo MIT ★1155（“A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents”）；promptfoo MIT ★28650；garak Apache-2.0 ★10544。【事实】HF：CheezOne 中日韩英注入/越狱集 cc-by-4.0（10K–100K）；nvidia Nemotron 间接注入集 cc-by-4.0（1K–10K）；deepset/prompt-injections apache-2.0。
+- 需求 3.5；赛道 3.5（C28 2026 规则，开放命题）；差异 2（双指标已是 AgentDojo 设计）；技术 3.5；数据 4；交付 3.5；验证 4.5；演示 4；后续 3.5。**置信度：中**。
+
+### K175 模型级联成本路由
+- **检索**：GitHub `repo:lm-sys/RouteLLM`、`llm cascade cost routing`（90）；HF API `openai/gsm8k`、`openai/openai_humaneval`。
+- **核验**：【事实】RouteLLM Apache-2.0 ★5793（最后推送 2024-08）；FluxRouter、cost-aware-hybrid-router、llm-cost-routing（“escalate-on-failure studies”）等 2026 项目。【事实】GSM8K、HumanEval HF 卡均 MIT。
+- 需求 3；赛道 2.5；差异 1.5；技术 3；数据 4.5；交付 4；验证 4.5；演示 2.5；后续 3。**置信度：中**。
+
+## 汇总：核验发现（不含总分与排名，总分由协调者按公式计算）
+
+### A. 核验发现“近乎相同的现有方案”，建议淘汰或降为其他作品的子模块
+| ID | 发现 | 建议 |
+|---|---|---|
+| K013 | ≥8 个 2026 年开源论文格式检查器，含“AI 配置生成规则”（fanji-jared/thesis-format-checker）与 GB/T 7714—2025 检查（hc-ui/gbt7714-lint）；国奖有《妙排》一等（排版）| 淘汰（差异 1）；对《妙排》属同主题不同环节，非换皮，但对开源工具无可测新增 |
+| K064 | bibtex-verifier（★140）+ 中文 research-citation-auditor（含论断支持）+ yinzheng-suyuan（知网候选核验）| 淘汰（差异 1.5）；中文元数据开放接口本环境不可达、覆盖未核实 |
+| K056 | 4C 二/三等先例 + ≥4 个 2026 中文同功能仓库（其一参加 2026 Qoder 高校赛）| 淘汰（差异 1.5，换皮风险） |
+| K043 | MinerU（★85k）、docling（★72k）、PDF 自动打标签开源工具已覆盖主体 | 并入 K034/K039 作模块或淘汰 |
+| K108 | 国内开源 App 隐私合规检测成熟（同程 AppScan ★1140、camille ★1685）| 淘汰或降级（政策文本比对是否已覆盖待读 README）|
+| K061 / K175 / K085 | 分别被 RefChecker+MiniCheck、RouteLLM+多个级联路由、issue triage bot 覆盖核心 | 作其他作品的校验/成本/查重模块，不宜单独参赛 |
+
+### B. 不可用或高风险数据（未到“不可用”程度，但须第 1 周落实）
+- K064：中文文献元数据无开放来源（推断），OpenAlex/Crossref 本环境 403。
+- K020：中文带人工分短答数据未找到，完全依赖教师授权。
+- K152：PsyDTCorpus 已核实（ModelScope 标 Apache-2.0），但危机场景必须有心理专业审核，缺则按 E2 淘汰。
+- K164：HF 文言镜像为个人上传、来源不明；现代点校本可能有著作权。
+- K114：misviz 数据集 gated=manual，需审批。
+
+### C. 自用金标准循环（E2 标红 K079、K105、K119；K081 在前半批）
+三项的“验证”维度统一压到 3，数据维度 3–4；评分前提：另请≥1 名未参与本研究深拆/E1 的人独立复标，报告一致率；并把样本扩到本研究之外（K079 ≥40 仓库；K105 改用自建漏洞示例+公开靶场；K119 ≥100 条含 E1 外数据集）。
+
+### D. 被“这不就是 X 吗”挑战最强的项（须在答辩首页给出对照）
+K034（Deque/Level Access AI 修复）、K114（ACL 2026 misviz）、K137（法定农药标签二维码）、K171（AgentDojo 双指标）、K144（imagecorruptions/COCO-C）、K079（ScanCode+SCANOSS）、K083（pytest-codeblocks/mktestdocs）。
+
+### E. 检索局限
+- GitHub 检索只覆盖仓库名/描述，未检索论文库与商业产品官网；“未检到同类”（K095、K129、K152 中文）只代表该检索式下无结果。
+- 商业产品（智学网、收银 SaaS、Adobe 自动标签、古籍平台自动标点等）多为【未核实】，答辩前需补查。
+- 4C 2027 规则未发布，所有 C01 赛道分按 2026 规则推断（≤3）；C13 赛道名与人数仅搜索摘要。

@@ -158,3 +158,40 @@
 - 核验：【事实】[ExceLint-addin](https://github.com/ExceLint/ExceLint-addin) ★108 Apache-2.0（“finds formula errors”）、[ExceLint](https://github.com/ExceLint/ExceLint) ★74 BSD-2-Clause、ExceLint-core 2026-12 推送。Excel 内置不一致公式检查【未核实】。
 - 逐维：需求 3｜赛道 3.5｜差异 1.5 学术专用工具已存在｜技术 3｜数据 3 语料许可待核｜交付 4｜验证 4 注入错误可测｜演示 3.5｜后续 3。
 - 置信度：中。
+
+## K118 开放数据集质量体检
+- 检索：GitHub `great_expectations in:name`、`ydata-profiling in:name`、`open government data quality assessment`（3）；`repo:` 精确检索 great_expectations/ydata-profiling 返回 422。
+- 核验：【事实】Great Expectations 现位于 [fivetran/great_expectations](https://github.com/fivetran/great_expectations)（★11,996，Apache-2.0，2026-12 推送）；ydata-profiling 原仓本轮未检到（fork landonzeng/ydata-profiling-multilingual 描述其来源）；学术 [qualityogd](https://github.com/chokkipaterne/qualityogd)。DE52 本环境不可访问（E1）。
+- 逐维：需求 2.5｜赛道 3.5（C01(4)）｜差异 2｜技术 3｜数据 2 入口未核｜交付 3.5｜验证 3｜演示 3｜后续 3。
+- 置信度：中低。
+
+## K123 政策条款→可执行规则→资格自测与材料清单
+- 检索：GitHub `政策 资格 判定 规则 引擎`（0）、`eligibility rules engine benefits policy as code`（0）、`repo:openfisca/openfisca-core`、`repo:CatalaLang/catala`；WebSearch `政策计算器 政务服务 惠企政策 匹配 免申即享 个人 资格`。
+- 核验：【事实·仅摘要】北京昌平“昌慧达”被称全国首款 AI 政策计算器，面向企业匹配千余项政策条款（[北京日报 2025-10-22](https://news.bjd.com.cn/2025/10/22/11365653.shtml)）；上海文件要求条件成熟政策“免申即享”（上海政府 PDF，未打开）；澎湃调研称资格认定类政策依赖企业填报（[澎湃](https://m.thepaper.cn/detail/31514927)）。面向个人的同类工具未检到。【事实】[OpenFisca](https://github.com/openfisca/openfisca-core) ★255 AGPL-3.0；[Catala](https://github.com/CatalaLang/catala) ★2,509 Apache-2.0。
+- 国奖：服创 14 届 A11（11 队，A）。
+- 逐维：需求 3.5 政府端已投入说明需求存在｜赛道 3.5｜差异 2.5 企业端已有、个人端空白待证｜技术 3.5 规则 DSL+推理为确定性校验器｜数据 3.5 公开政策、无隐私，原文待本地核｜交付 4｜验证 4 虚构案例一致率｜演示 4 与裸 LLM 同题对比｜后续 3。
+- 置信度：中。
+
+## K126 租房/实习合同与官方示范文本差异定位
+- 检索：GitHub `contract clause comparison template diff`（0）；WebSearch `住房租赁合同示范文本 住房和城乡建设部 市场监管总局 发布`。
+- 核验：【事实·仅摘要】北京市住房和城乡建设委员会与市场监管局 2023 年发布住房租赁合同示范文本（BF-2023-1206/1207，[beijing.gov.cn doc](https://www.beijing.gov.cn/ywdt/zwzt/htsfwb/shxfl/fw/201907/P020230316314048294624.doc)）；广州 2023 修订版、福建 2025 版；《住房租赁条例》第二十八条要求国务院住建与市场监管部门制定公布示范文本（[新华网 2025-07-21](https://www.news.cn/politics/20250721/14dc579ee415400f85113885c06963fe/c.html)）。全国版是否已发布未查到。商用合同审查产品【未核实】。
+- 逐维：需求 3.5｜赛道 3.5｜差异 2.5｜技术 3｜数据 3 示范文本有官方来源、真实合同须授权｜交付 4｜验证 3.5 样本小｜演示 4 并排高亮｜后续 3。
+- 置信度：中。
+
+## K134 病害识别的田间域迁移评估与“不确定就拒识”
+- 检索：GitHub `plant disease out-of-distribution rejection uncertainty`、`selective prediction plant disease field`（均 0）、`PlantDoc dataset`（71）。
+- 核验：【事实】[PlantDoc-Dataset](https://github.com/pratikkayal/PlantDoc-Dataset) ★477 CC-BY-4.0（CODS-COMAD 2020）；fork 描述 2,585 张、13 种、29 类；[Plant-Disease-Dataset-Shift-Analysis](https://github.com/Kyrie21323/Plant-Disease-Dataset-Shift-Analysis)（★2）做数据集偏移分析。PlantVillage cc-by-sa-3.0（HF API）。
+- 逐维：需求 3 农户接触不确定｜赛道 3.5｜差异 3 拥挤题换角度、无直接产品｜技术 3.5 不确定度+拒识｜数据 4 有公开田间集｜交付 4 CPU 可跑｜验证 4.5 覆盖率-准确率曲线｜演示 4｜后续 3.5 研究路径。
+- 置信度：中。
+
+## K140 道路/设施病害检测→去重→定位→工单闭环
+- 检索：GitHub `road damage detection deduplication tracking work order`、`road damage video tracking dedup GPS`（均 0）；WebSearch `道路病害 手机视频 巡检 AI 自动识别 去重 工单 养护 系统`。
+- 核验：【事实·仅摘要】IEEE 论文（TRID 收录）用物流车众包数据做城市级病害巡检，三阶段匹配去重，上海验证 mAP 79.6%、匹配率 75.66%（[TRID](https://trid.trb.org/View/2672837)）；专利 [CN108898085B](https://patents.google.com/patent/CN108898085B/zh)；RDD2022 cc-by-sa-4.0（HF API）。
+- 逐维：需求 3｜赛道 3.5｜差异 2.5 学术去重已有、题目拥挤｜技术 3.5｜数据 4｜交付 3.5 定位精度风险｜验证 4 重复工单率/复核时间｜演示 4 原始检出数 vs 工单数｜后续 3。
+- 置信度：中。
+
+## K150 检验报告可读化+就医问题清单（非诊断）
+- 检索：GitHub `lab report explanation LLM patient`（3）、`化验单 解读`（9）。
+- 核验：【事实】[medical_agent](https://github.com/kyle103/medical_agent)（★23，含化验单解读、声明不提供诊疗）、[report-interpreter](https://github.com/moonligh521/report-interpreter)（Apache-2.0）、MEDOR（MIT）、[tencent-medical-report-interpreter](https://github.com/SeaWork-Labs/tencent-medical-report-interpreter)（调用腾讯 ADP LLMReportInterpretation API，商用 API 存在性据该仓描述，未直接核实）。DE39/DE40 apache-2.0（HF API）。
+- 逐维：需求 3.5｜赛道 3.5｜差异 1.5 同类密集｜技术 2.5｜数据 3.5｜交付 3.5 需专业审核｜验证 3.5 忠实度+拒答率｜演示 3.5｜后续 2.5 医疗合规限制。
+- 置信度：中。
