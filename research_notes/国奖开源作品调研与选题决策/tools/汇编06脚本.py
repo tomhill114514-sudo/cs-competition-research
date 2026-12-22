@@ -31,11 +31,16 @@ def fix(k,txt):
     row=f"| {n} | {k} | {r['一级方向']} | {r['二级方向']} | {float(r['主榜总分']):g} | {r['证据置信度']} | {r['S-创新名次']} / {r['S-按时名次']} / {r['S-单人名次']} / {r['S-实验室名次']} |"
     t,c=re.subn(r'(\| 名次 \| 候选 ID[^\n]*\n\|[-| ]+\|\n)\|[^\n]*\|',lambda m:m.group(1)+row,t,count=1)
     if c==0: print('HEADER TABLE NOT FOUND',k)
-    note='> 【协调者合并注】表头的名次、总分与情景名次已按最新 05 表（F3 修订后）更新；卡内正文提到的名次与模拟频率以写卡时版本为准，最新值见 `F2_排名解读与稳健性.md` 与 `F2_排名稳健性模拟.csv`。'
+    note='> 【协调者合并注】表头的名次、总分与情景名次已按最新 05 表（F3 修订后）更新；卡内“转向 Kxxx（第 N 名）”等指引的名次也已同步；其余正文提到的名次与模拟频率以写卡时版本为准，最新值见 `F2_排名解读与稳健性.md` 与 `F2_排名稳健性模拟.csv`。'
     if k in rev:
         items='；'.join(f"#{a} {d}：{o} → {nn}" for a,d,o,nn in rev[k])
         sc='、'.join(f"{d}{r[d]}" for d in dims)
         note+=f"\n> 【评分修订】本项在写卡后经协调者裁定改分（{items}；详见 `F3_评分修订记录.md`）。**第 12 部分分项分表若与此不同，以此为准**：{sc}，主榜总分 {float(r['主榜总分']):g}。"
+    # 卡内“Kxxx（…第 N 名…）”形式的转向/并入指引，名次同步为最新 05a（历史叙述不带括号，不改）
+    def sync(m):
+        q=m.group(1)
+        return m.group(0) if q not in S else m.group(1)+m.group(2)+'（'+m.group(3)+'第 '+S[q]['主榜名次']+' 名'
+    t=re.sub(r'(K\d{3})([^K（\n|]{0,30})（([^（）\n|]*?)第 ?\d+ ?名',sync,t)
     t=re.sub(r'(\| 名次 \| 候选 ID[^\n]*\n\|[-| ]+\|\n\|[^\n]*\|\n)',lambda m:m.group(1)+'\n'+note+'\n',t,count=1)
     return t
 L=['# 06 五十个原创项目详卡','',

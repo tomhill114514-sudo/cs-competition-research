@@ -133,6 +133,76 @@ def t_weiruxuan():
     return '\n'.join(L)
 
 
+def t_fangxiang():
+    names = {}
+    for line in open(N + 'E1_方向地图与推导.md', encoding='utf-8'):
+        m = re.match(r'#{2,5} (D\d\d) (.+)', line)
+        if m:
+            names.setdefault(m.group(1), m.group(2).strip())
+    L = ['| 编号 | 一级方向 | 候选数 | 进入评分 | 前 50 | 前 10 |', '|---|---|---:|---:|---:|---|']
+    for d in sorted(names):
+        rs = [r for r in A if r['一级方向'] == d]
+        c = sum(1 for r in C if r.get('一级方向', '').startswith(d))
+        t = '、'.join(f"{r['候选ID']}（第 {r['主榜名次']}）" for r in rs if int(r['主榜名次']) <= 10) or '—'
+        L.append(f"| {d} | {names[d]} | {c} | {len(rs)} | {sum(1 for r in rs if int(r['主榜名次']) <= 50)} | {t} |")
+    return '\n'.join(L)
+
+
+def _part(b, n):
+    m = re.search(r'(?ms)^\*\*%d\. ?[^*]*\*\*(.*?)(?=^\*\*%d\. ?|\Z)' % (n, n + 1), b)
+    return m.group(1).strip() if m else ''
+
+
+def _field(txt, pat):
+    """取卡片中“标签：内容”一行；内容为空时取其下级条目。"""
+    ls = txt.split('\n')
+    for i, l in enumerate(ls):
+        m = re.match(r'^(\s*)[-*]?\s*(?:\*\*)?(?:%s)[^：:\n]{0,40}[：:](?:\*\*)?\s*(.*)$' % pat, l)
+        if not m:
+            continue
+        ind, v, sub = len(m.group(1)), m.group(2).strip(), []
+        for l2 in ls[i + 1:]:
+            if not l2.strip():
+                if sub or v:
+                    break
+                continue
+            bullet = re.match(r'^\s*([-*]|\d+\.)\s', l2)
+            if bullet and len(l2) - len(l2.lstrip()) > ind:
+                sub.append(re.sub(r'^\s*([-*]|\d+\.)\s+', '', l2))
+            elif not v and not sub and not bullet:
+                sub.append(l2.strip())
+            else:
+                break
+        out = ((v + ' ') if v else '') + '；'.join(x.strip().rstrip('。；;') for x in sub)
+        if len(out.strip()) >= 8:
+            return out.strip()
+    return ''
+
+
+CARD_MISS = []
+
+
+def t_kapian():
+    s = open(O + '06_五十个原创项目详卡.md', encoding='utf-8').read()
+    ps = re.split(r'(?m)^### (第\d+名 K\d{3} .*)$', s)
+    body = {re.search(r'K\d{3}', ps[i]).group(): ps[i + 1] for i in range(1, len(ps), 2)}
+    F = [('两周最小版本', 8, '两周 ?MVP|两周最小可用版本|两周最小版本|MVP'), ('最强基线', 9, '强基线|基线'),
+         ('第一周验证', 11, '第一周最小验证|第一周'), ('停止或转向', 11, '停止/转向条件|停止或转向条件|停止条件|停止')]
+    L = []
+    for r in A[:50]:
+        k = r['候选ID']
+        b = body[k]
+        L += [f"#### 第 {r['主榜名次']} 名　{k} {r['项目名']}（{float(r['主榜总分']):g} 分）", '',
+              '- **谁在什么情况下做什么**：' + _part(b, 1).lstrip('：: ').split('\n')[0]]
+        for name, n, pat in F:
+            v = _field(_part(b, n), pat)
+            if not v:
+                CARD_MISS.append((k, name))
+            L.append(f'- **{name}**：{v or "见 06 对应卡片"}')
+        L.append('')
+    return '\n'.join(L)
+
+
 fc = Counter(r['最终去留'].split('（')[0] for r in C)
 NUM = {
     '赛事数': len(R01),
@@ -154,7 +224,7 @@ NUM = {
 }
 TAB = {'赛事地图': t_saishi, '核心样本按赛事': t_hexin, '待核排除分类': t_daihe, '核心样本清单': t_hexin_list,
        '多奖项': t_duojiang, '权重': t_quan, '前50': t_top50, '前十分项': t_top10, '情景前十': t_qingjing,
-       '评分修订': t_xiuding, '未入选': t_weiruxuan}
+       '评分修订': t_xiuding, '未入选': t_weiruxuan, '方向去向': t_fangxiang, '项目卡摘要': t_kapian}
 
 src = N + 'L_完整报告正文.md'
 if not os.path.exists(src):
@@ -170,12 +240,16 @@ def sub(m):
     kind, key = m.group(1), m.group(2)
     if kind == '表' and key in TAB:
         return TAB[key]()
+    if kind == '块':
+        p = N + f'L_{key}.md'
+        if os.path.exists(p):
+            return open(p, encoding='utf-8').read().strip()
     if kind == '数' and key in NUM:
         return str(NUM[key])
     bad.append(m.group(0))
     return m.group(0)
 
 
-out = re.sub(r'\{\{(表|数):([^}]+)\}\}', sub, s)
+out = re.sub(r'\{\{(表|数|块):([^}]+)\}\}', sub, s)
 open(O + '08_完整调查报告.md', 'w', encoding='utf-8').write(out)
-print('写出 08，字符数', len(out), '未识别占位符', bad)
+print('写出 08，字符数', len(out), '未识别占位符', bad, '卡片缺字段', CARD_MISS)
