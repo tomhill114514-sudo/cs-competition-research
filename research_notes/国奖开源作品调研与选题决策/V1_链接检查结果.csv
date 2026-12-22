@@ -1,0 +1,155 @@
+﻿URL,主机,所在列,P编号,结果,http/curl,ls-remote,等价核验
+https://jsjds.blcu.edu.cn/2023congratulations.pdf,jsjds.blcu.edu.cn,获奖证据链接,P001 P003 P006 P009 P010 P013,可达,200/rc0,,
+https://github.com/hjhxy/2023-Chinese-Collegiate-Computing-Competition,github.com,仓库链接,P001,可达,403,ls-remote rc=0 bc9a13d8681d,
+https://jsjds.blcu.edu.cn/info/1043/2594.htm,jsjds.blcu.edu.cn,获奖证据链接,P002 P004 P008 P012 P015 P016,可达,200/rc0,,
+https://github.com/HYLZ-2019/ReadingMap,github.com,仓库链接,P002,可达,403,ls-remote rc=0 9fd52188e79a,
+https://github.com/b5389/prepay,github.com,仓库链接,P003,可达,403,ls-remote rc=0 29300bcb9cd0,
+https://github.com/Artimislyy/depression,github.com,仓库链接,P004,可达,403,ls-remote rc=0 3754d62acf87,
+https://github.com/YuanBoKong/speech,github.com,仓库链接,P006,可达,403,ls-remote rc=0 ae6d778e0c4b,
+https://github.com/xlzgb/BinocularVision,github.com,仓库链接,P008,可达,403,ls-remote rc=0 15bf3f3f6cc0,
+https://github.com/Goodfeelings6/jsjsj2023,github.com,仓库链接,P009,可达,403,ls-remote rc=0 d75e6328b718,
+https://github.com/duyu09/Intelligent-Learning-Platform,github.com,仓库链接,P010,可达,403,ls-remote rc=0 86023118b95b,
+https://github.com/shannany0606/2022_Computer_Design_Competition,github.com,仓库链接,P012,可达,403,ls-remote rc=0 b5565b4c319f,
+https://github.com/SakuraPuare/China_Carbon_Emission_Reduction_and_World_Energy_Consumption,github.com,仓库链接,P013,可达,403,ls-remote rc=0 2ed011e6ce3d,
+https://github.com/liuxiaolei88/Tipsapp-Wxapp,github.com,仓库链接,P015,可达,403,ls-remote rc=0 599a61669476,
+https://github.com/Xin-tong-Jiang/2022-Online-Appointment-Booking-Chatbot--DABAl,github.com,仓库链接,P016,可达,403,ls-remote rc=0 125be106653f,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L11,github.com,获奖证据链接,P102,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L11: | 2024年 | 一等奖      | Phoenix           | 哈尔滨工业大学（深圳） | https://gitlab.eduxiji.net/educg-gr
+https://github.com/oscomp/os-competition-info/blob/e1b523d408e90fc81060549db4a95d6c7bba4db4/ref-info-2025.md,github.com,获奖证据链接,P102 P103 P105 P106,可达（raw 等价核验）,403/rc0,,raw 200; 行数242; L-: 
+https://github.com/oscomp/first-prize-osk2024-phoenix,github.com,仓库链接,P102,可达,403,ls-remote rc=0 455a49352b42,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L12,github.com,获奖证据链接,P103,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L12: | 2024年 | 一等奖      | 练习时长两年半           | 哈尔滨工业大学     | https://gitlab.eduxiji.net/educg-gr
+https://github.com/oscomp/first-prize-osk2024-minotauros,github.com,仓库链接,P103,可达,403,ls-remote rc=0 24dcb2ee0189,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L14,github.com,获奖证据链接,P105,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L14: | 2024年 | 一等奖      | RustTrustHuster   | 华中科技大学      | https://gitlab.eduxiji.net/educg-gr
+https://github.com/oscomp/first-prize-osk2024-trustos,github.com,仓库链接,P105,可达,403,ls-remote rc=0 7389c3a7338f,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L15,github.com,获奖证据链接,P106,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L15: | 2024年 | 一等奖      | Pantheon          | 杭州电子科技大学    | https://gitlab.eduxiji.net/educg-gr
+https://github.com/oscomp/first-prize-osk2024-pantheon,github.com,仓库链接,P106,可达,403,ls-remote rc=0 e653a01d24e7,
+https://gitlab.eduxiji.net/csc1/csc-os/os2024/-/blob/main/2024年全国大学计算机系统能力大赛操作系统设计赛全国总决赛获奖名单-盖章.pdf,gitlab.eduxiji.net,获奖证据链接,P107 P108,可达,200/rc0,,
+https://jsj.nwpu.edu.cn/info/1598/23115.htm,jsj.nwpu.edu.cn,获奖证据链接,P107,可达,200/rc0,,
+https://github.com/guohuan78/NPUcore,github.com,仓库链接,P107,可达,403,ls-remote rc=0 92df1f46578c,
+https://github.com/Baozixu99/NPUcoreLA,github.com,仓库链接,P108,可达,403,ls-remote rc=0 10fb6448dfb4,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L6,github.com,获奖证据链接,P109,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L6: | 2025年 | 一等奖      | NoAxiom           | 杭州电子科技大学    | https://gitlab.eduxiji.net/educg-gr
+https://github.com/NoAxiom/NoAxiom-OS,github.com,仓库链接,P109,可达,403,ls-remote rc=0 77c4a15c75a7,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L4,github.com,获奖证据链接,P110,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L4: | 2025年 | 一等奖      | Chronix           | 哈尔滨工业大学（深圳） | https://gitlab.eduxiji.net/educg-gr
+https://github.com/PACTHEMAN123/Chronix,github.com,仓库链接,P110,可达,403,ls-remote rc=0 a7ccb6bc42bf,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L3,github.com,获奖证据链接,P111,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L3: | 2025年 | 一等奖      | Del0n1x           | 哈尔滨工业大学（深圳） | https://gitlab.eduxiji.net/educg-gr
+https://github.com/Ya0rk/myOS,github.com,仓库链接,P111,可达,403,ls-remote rc=0 9fbcbbe42cbf,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L5,github.com,获奖证据链接,P112,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L5: | 2025年 | 一等奖      | rustflyer         | 哈尔滨工业大学（深圳） | https://gitlab.eduxiji.net/educg-gr
+https://github.com/RustFlyer/OS,github.com,仓库链接,P112,可达,403,ls-remote rc=0 3b2a7397cc6b,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L7,github.com,获奖证据链接,P113,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L7: | 2025年 | 一等奖      | StarryX           | 杭州电子科技大学    | https://gitlab.eduxiji.net/educg-gr
+https://github.com/cstheo/StarryX,github.com,仓库链接,P113,可达,403,ls-remote rc=0 3d364a344b04,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L8,github.com,获奖证据链接,P114,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L8: | 2025年 | 一等奖      | Starry Mix        | 清华大学        | https://gitlab.eduxiji.net/educg-gr
+https://github.com/Starry-Mix-THU/starry-mix,github.com,仓库链接,P114,可达,403,ls-remote rc=0 810e33cf35a8,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L17,github.com,获奖证据链接,P117,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L17: | 2023年 | 特等奖      | PLNTRY            | 西安交通大学      | https://gitlab.eduxiji.net/PLNTRY/O
+https://github.com/js2xxx/umi,github.com,仓库链接,P117,可达,403,ls-remote rc=0 da57a57c52d6,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L18,github.com,获奖证据链接,P118,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L18: | 2023年 | 一等奖      | 种田队               | 北京航空航天大学    | https://gitlab.eduxiji.net/20231000
+https://gitlab.eduxiji.net/202310006101080/zhongtianos,gitlab.eduxiji.net,仓库链接,P118,可达,200,ls-remote rc=0 8f9db2c9f4ba,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L19,github.com,获奖证据链接,P119,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L19: | 2023年 | 一等奖      | Alien             | 北京理工大学      | https://gitlab.eduxiji.net/20231000
+https://github.com/oscomp/os-competition-info/blob/e1b523d408e90fc81060549db4a95d6c7bba4db4/ref-info-2024.md#L61,github.com,获奖证据链接,P119,可达（raw 等价核验）,403/rc0,,raw 200; 行数193; L61: - [一等奖：北京理工大学-Alien](https://gitlab.eduxiji.net/202310007101563/Alien)
+https://github.com/Godones/Alien,github.com,仓库链接,P119,可达,403,ls-remote rc=0 181b263bbcae,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L20,github.com,获奖证据链接,P120,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L20: | 2023年 | 一等奖      | Titanix           | 哈尔滨工业大学（深圳） | https://gitlab.eduxiji.net/20231812
+https://github.com/greenhandzpx/Titanix,github.com,仓库链接,P120,可达,403,ls-remote rc=0 bf32a0708fe4,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L21,github.com,获奖证据链接,P121,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L21: | 2023年 | 一等奖      | 你说对不队             | 河南科技大学      | https://gitlab.eduxiji.net/20231046
+https://github.com/Byte-OS/ByteOS,github.com,仓库链接,P121,可达,403,ls-remote rc=0 06171525001d,
+https://github.com/oscomp/os-competition-info/blob/e1b523d408e90fc81060549db4a95d6c7bba4db4/ref-info-2024.md#L62,github.com,获奖证据链接,P122,可达（raw 等价核验）,403/rc0,,raw 200; 行数193; L62: - [二等奖：华中科技大学-AVX](https://gitlab.eduxiji.net/202310487101114/oskernel2023-avx)
+https://gitlab.eduxiji.net/202310487101114/oskernel2023-avx,gitlab.eduxiji.net,仓库链接,P122,可达,200,ls-remote rc=0 245cedc9aa06,
+https://github.com/oscomp/os-competition-info/blob/e1b523d408e90fc81060549db4a95d6c7bba4db4/ref-info-2024.md#L63,github.com,获奖证据链接,P123,可达（raw 等价核验）,403/rc0,,raw 200; 行数193; L63: - [二等奖：哈尔滨工业大学（深圳）-MankorOS](https://gitlab.eduxiji.net/MankorOS/OSKernel2023-MankorOS)
+https://github.com/mankoros/mankoros,github.com,仓库链接,P123,可达,403,ls-remote rc=0 5d0a10160494,
+https://github.com/oscomp/os-competition-info/blob/e1b523d408e90fc81060549db4a95d6c7bba4db4/ref-info-2024.md#L64,github.com,获奖证据链接,P124,可达（raw 等价核验）,403/rc0,,raw 200; 行数193; L64: - [二等奖：西北工大-npucore+](https://gitlab.eduxiji.net/202310699101073/oskernel2023-npucore-plus
+https://gitlab.eduxiji.net/202310699101073/oskernel2023-npucore-plus,gitlab.eduxiji.net,仓库链接,P124,可达,200,ls-remote rc=0 e151408fa28b,
+https://github.com/oscomp/os-competition-info/blob/e1b523d408e90fc81060549db4a95d6c7bba4db4/ref-info-2024.md#L65,github.com,获奖证据链接,P125,可达（raw 等价核验）,403/rc0,,raw 200; 行数193; L65: - [三等奖：武汉大学-AA5555AA](https://gitlab.eduxiji.net/202310486101581/luoos)
+https://gitlab.eduxiji.net/202310486101581/luoos,gitlab.eduxiji.net,仓库链接,P125,可达,200,ls-remote rc=0 a8ac0a80f34d,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L25,github.com,获奖证据链接,P129,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L25: | 2022年 | 一等奖      | Maturin           | 清华大学        | https://gitlab.eduxiji.net/educg-gr
+https://github.com/scPointer/maturin,github.com,仓库链接,P129,可达,403,ls-remote rc=0 989b54188ae9,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L27,github.com,获奖证据链接,P131,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L27: | 2022年 | 一等奖      | NPUcore           | 西北工业大学      | https://gitlab.eduxiji.net/educg-gr
+https://github.com/echodjx/NPUcore,github.com,仓库链接,P131,可达,403,ls-remote rc=0 a50b97f02d4b,
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L28,github.com,获奖证据链接,P132,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L28: | 2021年 | 一等奖      | UltraOS           | 哈尔滨工业大学（深圳） | https://gitlab.eduxiji.net/ultratea
+https://github.com/oscomp/2021oscomp-best-kernel-design-impl/tree/2021-ultraos,github.com,仓库链接+获奖证据链接,P132,可达（ls-remote 等价核验）,403/rc0,,ls-remote 分支存在 a9f30acf60fb
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L29,github.com,获奖证据链接,P133,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L29: | 2021年 | 一等奖      | 3Los              | 华中科技大学      | https://gitlab.eduxiji.net/retrhelo
+https://github.com/oscomp/2021oscomp-best-kernel-design-impl/tree/2021-xv6,github.com,仓库链接+获奖证据链接,P133,可达（ls-remote 等价核验）,403/rc0,,ls-remote 分支存在 d7f3e5e7ba30
+https://github.com/oscomp/os-competition-info/blob/520eb01bbb7914bb0fc8f771147385dd7216eaaa/os-kernel-winners.md#L30,github.com,获奖证据链接,P134,可达（raw 等价核验）,403/rc0,,raw 200; 行数31; L30: | 2021年 | 一等奖      | 404小队             | 中国科学院大学     | https://gitlab.eduxiji.net/HappyEri
+https://github.com/oscomp/2021oscomp-best-kernel-design-impl/tree/2021-404,github.com,仓库链接+获奖证据链接,P134,可达（ls-remote 等价核验）,403/rc0,,ls-remote 分支存在 3a1bd5903cb4
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L4,github.com,获奖证据链接,P136,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L4: | 2025年 | 一等奖 | 好电兵                  | 电子科技大学      | proj325 | 面向AI计算的可信GPU计算框架           
+https://github.com/oscomp/first-prize-osf2025-GPU-RPlayer,github.com,仓库链接,P136,可达,403,ls-remote rc=0 02b4d8346401,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L5,github.com,获奖证据链接,P137,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L5: | 2025年 | 一等奖 | PriChain             | 华中科技大学      | proj62  | Linux 锁优先级传递               
+https://github.com/oscomp/first-prize-osf2025-linux-rtmutex,github.com,仓库链接,P137,可达,403,ls-remote rc=0 74f8f597ff86,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L7,github.com,获奖证据链接,P139,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L7: | 2025年 | 一等奖 | FastPoke             | 哈尔滨工业大学（深圳） | proj289 | 基于内核态/用户态 eBPF 实现高性能用户态文件系统
+https://github.com/oscomp/first-prize-osf2025-eFuse,github.com,仓库链接,P139,可达,403,ls-remote rc=0 dbd44c214575,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L8,github.com,获奖证据链接,P140,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L8: | 2025年 | 一等奖 | 黑天鹅                  | 哈尔滨工业大学（深圳） | proj352 | 实现基于LLM的kdump分析            
+https://github.com/oscomp/first-prize-osf2025-LLM-based-kdump-analysis,github.com,仓库链接,P140,可达,403,ls-remote rc=0 8f4dc1d59f6c,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L9,github.com,获奖证据链接,P141,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L9: | 2025年 | 一等奖 | 我重生了这一世我要夺回属于我的OS赛冠军 | 哈尔滨工业大学（深圳） | proj248 | Heap 异常检测工具。               
+https://github.com/oscomp/first-prize-osf2025-heap_detection,github.com,仓库链接,P141,可达,403,ls-remote rc=0 9832d8a60240,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L10,github.com,获奖证据链接,P142,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L10: | 2025年 | 一等奖 | GPNPU                | 西北工业大学      | proj410 | 基于飞腾平台的Type-1型Hypervisor移植优
+https://github.com/oscomp/first-prize-osf2025-ft-Type1Hvisor,github.com,仓库链接,P142,可达,403,ls-remote rc=0 7d22c435fa7c,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L11,github.com,获奖证据链接,P143,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L11: | 2024年 | 一等奖 | 努力拼搏                 | 电子科技大学      | proj91  | 移植 ROS2 到 SylixOS          
+https://github.com/oscomp/first-prize-osf2024-ROS2toSylix,github.com,仓库链接,P143,可达,403,ls-remote rc=0 1f8c81669da2,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L12,github.com,获奖证据链接,P144,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L12: | 2024年 | 一等奖 | 啥啥都队                 | 中国科学技术大学    | proj333 | 基于Qemu的龙架构平台高性能插桩工具        
+https://github.com/oscomp/first-prize-osf2024-LoongarchInsertIfCall,github.com,仓库链接,P144,可达,403,ls-remote rc=0 7b9e6eac9f6a,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L13,github.com,获奖证据链接,P145,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L13: | 2024年 | 一等奖 | Moca-Mola            | 华东师范大学      | proj207 | 实现一个简易操作系统                 
+https://github.com/oscomp/first-prize-osf2024-MOS,github.com,仓库链接,P145,可达,403,ls-remote rc=0 f15644175ab4,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L14,github.com,获奖证据链接,P146,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L14: | 2024年 | 一等奖 | RRAM                 | 华中科技大学      | proj241 | 南大PA实验的LoongArch支持。该实验通过构建一
+https://github.com/oscomp/first-prize-osf2024-RRAM,github.com,仓库链接,P146,可达,403,ls-remote rc=0 8a4ab75ba838,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L16,github.com,获奖证据链接,P148,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L16: | 2024年 | 一等奖 | HUSTer               | 华中科技大学      | proj306 | 基于框内核架构的Rust OS实践与创新       
+https://github.com/oscomp/first-prize-osf2024-AsterinasNamespace,github.com,仓库链接,P148,可达,403,ls-remote rc=0 2df9799fa8bd,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L17,github.com,获奖证据链接,P149,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L17: | 2024年 | 一等奖 | 金博老师yyds             | 清华大学        | proj226 | 灵活组合的操作系统模块和框架             
+https://github.com/oscomp/first-prize-osf2024-StarryOS-yyds,github.com,仓库链接,P149,可达,403,ls-remote rc=0 9dc90edc02e7,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L19,github.com,获奖证据链接,P151,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L19: | 2023年 | 一等奖 | SWuOS                | 西南大学        | proj211 | pcre2函数库的JIT代码生成           
+https://github.com/oscomp/first-prize-osf2023-LoongArchPCRE2jit,github.com,仓库链接,P151,可达,403,ls-remote rc=0 4ab49e3ede08,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L21,github.com,获奖证据链接,P153,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L21: | 2023年 | 一等奖 | BugMaker             | 哈尔滨工业大学（深圳） | proj113 | 基于SPDK实现Linux用户态IO多路径软件    
+https://github.com/oscomp/first-prize-osf2023-SUMP,github.com,仓库链接,P153,可达,403,ls-remote rc=0 6dc90ec67c93,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L22,github.com,获奖证据链接,P154,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L22: | 2023年 | 一等奖 | BoesFS               | 哈尔滨工业大学（深圳） | proj201 | 使用 eBPF 进行 serverless 场景下或 
+https://github.com/oscomp/first-prize-osf2023-BoesFS,github.com,仓库链接,P154,可达,403,ls-remote rc=0 1a9502cb2ed5,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L23,github.com,获奖证据链接,P155,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L23: | 2023年 | 一等奖 | R-PRO                | 西北工业大学      | proj193 | 移植react ui框架到OneOS         
+https://github.com/oscomp/first-prize-osf2023-OneOSjs,github.com,仓库链接,P155,可达,403,ls-remote rc=0 373bc234437a,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L24,github.com,获奖证据链接,P156,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L24: | 2023年 | 一等奖 | nopnop               | 华中科技大学      | proj227 | 基于eBPF的轻量化资源隔离技术           
+https://github.com/oscomp/first-prize-osf2023-Esolation,github.com,仓库链接,P156,可达,403,ls-remote rc=0 55c0ece96269,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L26,github.com,获奖证据链接,P158,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L26: | 2022年 | 一等奖 | 牛校牛子队                | 浙江大学        | proj118 | 实现一个基于eBPF技术监控容器行为的工具      
+https://github.com/oscomp/first-prize-osf2022-Eunomia,github.com,仓库链接,P158,可达,403,ls-remote rc=0 a40ef173da4d,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L27,github.com,获奖证据链接,P159,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L27: | 2022年 | 一等奖 | 金角银角与钝角              | 浙江大学        | proj121 | 使用哈希页表实现虚拟机的stage-2页表      
+https://github.com/oscomp/first-prize-osf2022-RISCVPageTable,github.com,仓库链接,P159,可达,403,ls-remote rc=0 4c223b22a823,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L28,github.com,获奖证据链接,P160,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L28: | 2022年 | 一等奖 | LMY                  | 哈尔滨工业大学（深圳） | proj120 | 实现智能的操作系统异常检测              
+https://github.com/oscomp/first-prize-osf2022-OSdetector,github.com,仓库链接,P160,可达,403,ls-remote rc=0 d9d661e714ef,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L29,github.com,获奖证据链接,P161,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L29: | 2022年 | 一等奖 | SwornDisk            | 厦门大学        | proj47  | 面向可信执行环境的OS。               
+https://github.com/oscomp/first-prize-osf2022-SwornDisk,github.com,仓库链接,P161,可达,403,ls-remote rc=0 c5899a8d747e,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L30,github.com,获奖证据链接,P162,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L30: | 2022年 | 一等奖 | 涛羊羊队                 | 中国科学技术大学    | proj97  | 开源操作系统的LoongArch移植-seL4微内核 
+https://github.com/oscomp/first-prize-osf2022-la-seL4-tyyteam,github.com,仓库链接,P162,可达,403,ls-remote rc=0 224d66f6de93,
+https://github.com/oscomp/os-competition-info/blob/4787f7e5bf06335f0a00d0c0a5e24ccfeaed3a0e/os-funtion-winners.md#L31,github.com,获奖证据链接,P163,可达（raw 等价核验）,403/rc0,,raw 200; 行数35; L31: | 2021年 | 一等奖 | HoitFS               | 哈尔滨工业大学(深圳) | proj32  | 支持 NorFlash 的文件系统          
+https://github.com/oscomp/first-prize-osf2021-HOITFS,github.com,仓库链接,P163,可达,403,ls-remote rc=0 a1e02abf5f85,
+https://gitlab.eduxiji.net/csc1/nscscc/compiler2025/-/blob/main/2025年编译大赛全国总决赛获奖名单公告.pdf,gitlab.eduxiji.net,获奖证据链接,P165 P166 P167 P168 P169 P170 P172,可达,200/rc0,,
+https://github.com/0x676e616c63/gnalc,github.com,仓库链接,P165,可达,403,ls-remote rc=0 af6ff8f1aa3e,
+https://github.com/Poseidon-fan/GeeCeeCee,github.com,仓库链接,P166,可达,403,ls-remote rc=0 874d837ca10a,
+https://github.com/SystemF-Bisheng/Compiler2025-SystemF,github.com,仓库链接,P167,可达,403,ls-remote rc=0 f157e0a4368c,
+https://github.com/Yang00002/Compiler2025-SysY,github.com,仓库链接,P168,可达,403,ls-remote rc=0 68490e5430cc,
+https://github.com/Crzax/compiler2025-x,github.com,仓库链接,P169,可达,403,ls-remote rc=0 2fa6fca9d17c,
+https://github.com/zmr-233/LycorisRecompile,github.com,仓库链接,P170,可达,403,ls-remote rc=0 0c6906c8d624,
+https://gitlab.eduxiji.net/csc1/nscscc/compiler2026/-/blob/main/2026年全国大学生计算机系统能力大赛编译系统设计赛_华为毕昇杯_全国总决赛获奖名单公告-2026.9.4.pdf,gitlab.eduxiji.net,获奖证据链接,P172,可达,200/rc0,,
+https://github.com/XJTU-Compiler-26/sysy-compiler,github.com,仓库链接,P172,可达,403,ls-remote rc=0 0b9c221406ef,
+https://gitlab.eduxiji.net/csc1/csc-cpu/cpu2026/-/blob/main/2026年全国大学生计算机系统能力大赛CPU设计赛_龙芯杯_获奖名单公告-20260827.pdf,gitlab.eduxiji.net,获奖证据链接,P181 P183,可达,200/rc0,,
+https://github.com/YeXiHuTeam/YeXiHuCore,github.com,仓库链接,P181,可达,403,ls-remote rc=0 f0a2bcb76e17,
+https://github.com/xpppg/HIT-NSCSCC-2026-TEAM1,github.com,仓库链接,P183,可达,403,ls-remote rc=0 0cce329f3c9f,
+https://gitlab.eduxiji.net/csc1/csc-db/db2025/-/blob/main/2025年全国大学生计算机系统能力大赛数据库系统设计赛全国总决赛名单公告.pdf,gitlab.eduxiji.net,获奖证据链接,P188,可达,200/rc0,,
+https://github.com/RushDB-Lab/CSCC-DB-Rucbase-2025,github.com,仓库链接,P188,可达,403,ls-remote rc=0 84e3a7c767bc,
+https://gitlab.eduxiji.net/csc1/csc-db/db2024/-/blob/main/2024数据库设计大赛全国赛获奖名单-最终.pdf,gitlab.eduxiji.net,获奖证据链接,P189 P190,可达,200/rc0,,
+https://github.com/RushDB-Lab/CSCC-DB-Rucbase-2024,github.com,仓库链接,P189,可达,403,ls-remote rc=0 ecdbc4f9d1f3,
+https://github.com/Kosthi/CSCC-DB-Rucbase-2024,github.com,仓库链接,P190,可达,403,ls-remote rc=0 3bb4976c28f5,
+https://gitlab.eduxiji.net/csc1/csc-os/os2026/-/blob/main/2026年全国大学生计算机系统能力大赛操作系统设计赛全国总决赛获奖名单公告.pdf,gitlab.eduxiji.net,获奖证据链接,P193 P194,可达,200/rc0,,
+https://github.com/ya2yo/oskernel2026-ya2yos,github.com,仓库链接,P193,可达,403,ls-remote rc=0 610041d47567,
+https://gitlab.eduxiji.net/csc1/csc-os/os2025/-/blob/main/2025年全国大学生计算机系统能力大赛操作系统设计赛全国总决赛获奖名单公告.pdf,gitlab.eduxiji.net,获奖证据链接,P194,可达,200/rc0,,
+https://github.com/Blankke/F7LY,github.com,仓库链接,P194,可达,403,ls-remote rc=0 9ce96ce47122,
+https://www.fwwb.org.cn/news/show/663,www.fwwb.org.cn,获奖证据链接,P251 P252,可达,200/rc0,,
+https://github.com/lhlucy/shuzhimianpin,github.com,仓库链接,P251,可达,403,ls-remote rc=0 9a9ab75f83b1,
+https://github.com/gy-host-w/Interview-Assistant,github.com,仓库链接,P252,可达,403,ls-remote rc=0 365f1b13c226,
+https://www.tiaozhanbei.net/article/15814/,www.tiaozhanbei.net,获奖证据链接,P301 P302 P304,可达,200/rc0,,
+https://github.com/HUSTMiracle/BLBDGCD_huawei2024,github.com,仓库链接,P301,可达,403,ls-remote rc=0 bad9da5919d6,
+https://github.com/Anionex/pcb-defect-detection-app,github.com,仓库链接,P302,可达,403,ls-remote rc=0 e9480efe1a3f,
+https://github.com/XLin-He/Structure-Adaptive-Quantum-Classical-Hybrid-Graph-Transformer,github.com,仓库链接,P304,可达,403,ls-remote rc=0 cac79650040c,
+https://www.tiaozhanbei.net/article/15817/,www.tiaozhanbei.net,获奖证据链接,P305,可达,200/rc0,,
+https://github.com/Nobody-Zhang/huaweicloud_2023,github.com,仓库链接,P305,可达,403,ls-remote rc=0 e8373fb9ec2b,
+https://github.com/OpenTenBase/website/blob/659bddcaca2af45a26b3f598b44f8555b4b84ee6/content/chinese/news/news-post-55.md,github.com,获奖证据链接,P401,可达（raw 等价核验）,403/rc0,,raw 200; 行数186; L-: 
+https://github.com/xjdysq/SQLoptimize,github.com,仓库链接,P401,可达,403,ls-remote rc=0 dff661a542e0,
+https://github.com/PFCCLab/blog/blob/0bdcb37eb3bb812ad5b6b402fa2d19b019c5f5a8/src/posts/suzhou-kaifangyuanzi.md,github.com,获奖证据链接,P403,可达（raw 等价核验）,403/rc0,,raw 200; 行数116; L-: 
+https://atomgit.com/paddleocr_competition/openocr,atomgit.com,仓库链接,P403,无法核验·网络策略,000/rc56,,
+https://github.com/PFCCLab/blog/blob/0bdcb37eb3bb812ad5b6b402fa2d19b019c5f5a8/src/posts/xian-event.md,github.com,获奖证据链接,P408,可达（raw 等价核验）,403/rc0,,raw 200; 行数39; L-: 
+https://github.com/PaddlePaddle/Paddle/issues/54705,github.com,仓库链接,P408,无法核验·403,403/rc0,,无 raw 等价
+https://github.com/Yeti-791/Tsec-Hackathon,github.com,获奖证据链接,P409 P413 P416,可达,403,ls-remote rc=0 2c7e9dd28d31,
+https://github.com/SanMuzZzZz/LuaN1aoAgent,github.com,仓库链接,P409,可达,403,ls-remote rc=0 78c1d38948c7,
+https://github.com/yhy0/CHYing-agent,github.com,仓库链接,P413,可达,403,ls-remote rc=0 0d2ee81fa783,
+https://github.com/oritera/Cairn,github.com,仓库链接,P416,可达,403,ls-remote rc=0 8e7e0ea67552,
