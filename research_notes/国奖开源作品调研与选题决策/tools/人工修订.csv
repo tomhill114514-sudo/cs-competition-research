@@ -1,0 +1,509 @@
+P编号,字段,操作,新值,理由与来源
+P301,*,替换AIpro,OrangePi 5 Plus（原记 AIpro，经 D3 据源码更正）,D3 深拆据仓库源码与文档确认开发板型号
+C21g*,证据等级归类,设置,A†（主办方资源仓口径，官方身份未独立核实）,S1 指出 A* 两种含义冲突；腾讯赛 A 级仅依赖自称官方的 GitHub 资源仓
+P410,核心样本归类,设置,否,S1/D5：线上赛冠军为初赛阶段名次，非决赛奖项，不计入国奖核心样本（深拆保留作智能体参考）
+P410,备注,追加,线上赛冠军为初赛阶段名次；决赛一等奖为另一队（D5）,D5
+P409,许可,设置,MIT（早期版本）→ AGPL-3.0（后续版本）,D5 据提交历史
+P265,备注,追加,后端 222 个 Java 文件中 123 个与上游 Jarrettluo/document-sharing-site（MIT）完全相同，团队代码约 10%–29%；OCR 为 TextIn 商业 API（D6）,D6 逐文件比对
+P101,备注,追加,获奖时 os/src 去除填充行后 94.6% 与继承基线逐行相同（R3/D4），作“继承基线与奖项分离”反例,R3/D4
+P003,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P009,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P010,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P002,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P006,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P001,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P008,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P301,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P302,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P305,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P117,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P102,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P165,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P190,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P401,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P409,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P410,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P408,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P251,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P252,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P265,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P227,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,第二批深拆 D1–D6
+P303,核验深度,设置,文档级（仅 App 前端公开，核心不可见；D3）,第二批深拆
+P201,核验深度,设置,文档级（宣称功能多数在源码中不存在；D6）,第二批深拆
+C21g*,获奖证据等级,设置,A†,V1-04：三处记号不一，统一为 A†（主办方资源仓口径）
+P022,核心样本归类,设置,否,V1-01：与 P201 同一仓库
+P022,备注,追加,【重复编号】同 P201（同一仓库、同一作品）。编号保留以便追溯，不重复计数；内容以 P201 与 02a 为准。03 深拆全文用 P201，故保留 P201 而非先出现的 P022,V1-01
+P022,学校,设置,中国石油大学（华东）（服创官方附件 2401147；见 V1 A3）,V1-01
+P022,许可,设置,MIT（根目录 LICENSE 文件）,V1-01
+P201,备注,追加,同一仓库另占 P022（重复编号，不计数）；四项奖逐条定级见 02a：4C 第16届一等奖被 2023 官方名单否定、软件杯二等奖 D、网挑三等奖 C、服创北部区域赛三等奖 A（非国奖）,V1-01
+P188,备注,追加,与 P189 为同队跨年迭代（2024 版 src 161 个文件中 130 个与本版相同）。计数规则：不同届次且不同仓库，分别编号；同一仓库跨届（如 P172、P194）只占一个编号,V1-02
+P189,备注,追加,与 P188 为同队跨年迭代，见 P188,V1-02
+P189,版本(提交哈希+日期),设置,ecdbc4f 2025-09-20（赛后单次上传，获奖时版本不可回溯）,V1-03
+P189,许可,设置,MulanPSL-2.0（根 License）+README 竞赛附加条款（禁止直接提交本仓库代码或关键模块作为参赛作品）,V1-03
+P190,许可,设置,MulanPSL-2.0+README 声明（技术委员会已备案，禁止直接提交参赛）,V1-03 同类
+P409,疑点,追加,资源仓奖励规则未注明适用届次，“二等奖”为按排名推断，置信度中,V1-05
+P170,获奖时版本说明,设置,获奖时约为 185a068（2025-08-20）；HEAD 0c6906c 为 2026-07-09 赛后版本,V1-06
+P009,版本(提交哈希+日期),设置,b8ffef0 2023-06-29（国赛前最后一次提交）；HEAD d75e632 2026-03-07,V1-07；协调者 git log 复核
+P013,疑点,追加,仓库无学校与成员信息，匹配只靠完整作品名+赛事名+时间，接近“较强”下限,V1-08
+P001,备注,追加,README 另声称“人工智能赛道省一等奖”（C，见 02a）,V1-09
+P026,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,证据定位,设置,汇编 PDF 第52页，作品编号2025020887,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,作品名,设置,慧图工坊—机器学习与图像处理综合教学实验平台,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,学校,设置,西南林业大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,赛题号或作品编号,设置,2025020887,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,原始奖名,设置,二等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,赛道或类别,设置,软件应用与开发,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,匹配强度,设置,强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,匹配理由,设置,仓库内《作品信息摘要》写明作品编号 2025020887、作品名与大类，和名单逐项一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,代码可用性,设置,核心实现可见（Java 后端 49 个文件、Vue 前端 20 个、Python 评分服务；附设计文档与国赛 PPT）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,许可,设置,限制性许可（Custom Source-Available License），不是开源许可,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P026,疑点,设置,—,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,证据定位,设置,汇编 PDF 第56页，作品编号2025067713,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,作品名,设置,VirTour——基于MCP与RAG技术的沉浸云旅系统,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,学校,设置,西南大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,赛题号或作品编号,设置,2025067713,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,原始奖名,设置,二等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,赛道或类别,设置,软件应用与开发,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,匹配强度,设置,较强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,匹配理由,设置,仓库名 virtour，README 写明第十八届 4C 虚拟文旅项目、自述国二；后端含 mcp_server 与 rag 模块，与作品名中的 MCP、RAG 对应,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,代码可用性,设置,核心实现可见但量小（后端 Python 861 行：RAG、MCP、语音合成）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,许可,设置,后端 MIT；前端仓库授权不明,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P028,疑点,设置,学校未在仓库中写明,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,证据定位,设置,汇编 PDF 第75页，作品编号2025059606,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,作品名,设置,DataInsight——查询分析一体的经济数据门户网站,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,学校,设置,福州大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,赛题号或作品编号,设置,2025059606,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,原始奖名,设置,三等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,赛道或类别,设置,软件应用与开发,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,匹配强度,设置,较强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,匹配理由,设置,仓库名 DataInsight，README 自述 2025 年国家级三等奖；含 fzuSE2024.exe，与福州大学吻合,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,代码可用性,设置,核心实现可见（Go 后端 21 个文件，Python 分析脚本 17 个）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,许可,设置,MIT，但版权人为 2018 Hyper（疑为脚手架自带），作品本身授权范围不清,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P029,疑点,设置,由 2024 年课程项目延伸而来；“山东泰安”是决赛地,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1041/2914.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,证据定位,设置,汇编 PDF 第309页，作品编号2026018618,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,作品名,设置,乐天筑迹——以白居易人生轨迹为线索的唐代建筑AI可视化,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,学校,设置,安徽师范大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,赛题号或作品编号,设置,2026018618,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,原始奖名,设置,二等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,年份届次,设置,2026（第19届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,赛道或类别,设置,信息可视化设计,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,匹配强度,设置,强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,匹配理由,设置,作品名、届次、奖级与 README 一致，名称独特,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,代码可用性,设置,核心实现可见（React 与 Three.js，119 个 TS/TSX 文件）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P030,疑点,设置,赛后（2026-12-11）一次性上传，不能确认就是参赛版本,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1041/2914.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,证据定位,设置,汇编 PDF 第249页，作品编号2026070156,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,作品名,设置,吉韵遗风,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,学校,设置,北华大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,赛题号或作品编号,设置,2026070156,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,原始奖名,设置,三等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,年份届次,设置,2026（第19届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,赛道或类别,设置,软件应用与开发,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,匹配强度,设置,强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,匹配理由,设置,README 标题“吉韵遗风”、面向吉林非遗文旅、自述国家级三等奖，与名单作品名、省份、奖级一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,代码可用性,设置,核心实现可见（Django 后端 87 个 Python 文件，Vue 前端 45 个）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P031,疑点,设置,—,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,证据定位,设置,汇编 PDF 第169页，作品编号2025041929,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,作品名,设置,云泊车海——多维传感智慧停车系统,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,学校,设置,沈阳工业大学辽阳分校,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,赛题号或作品编号,设置,2025041929,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,原始奖名,设置,三等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,赛道或类别,设置,物联网应用,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,匹配强度,设置,强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,匹配理由,设置,作品名独特；README 写明第十八届（2025）物联网赛道国家级三等奖，与名单类别、奖级一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,代码可用性,设置,核心实现可见（Java 377、Vue 120，另有小程序；后端基于若依框架）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,许可,设置,子目录 LICENSE 为 MIT,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P033,疑点,设置,【推断】LICENSE 正文与若依模板相同、版权人写成 2018 Vehiclecove，上游署名可能被改，复用前应核对；README 另一处写“2024”，与名单年份不符,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,证据定位,设置,汇编 PDF 第33页，作品编号2025017418,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,作品名,设置,“稻医生·虫鉴宝典”—基于yolov8的水稻害虫检测与AI问答系统,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,学校,设置,黑龙江工业学院,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,赛题号或作品编号,设置,2025017418,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,原始奖名,设置,三等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,赛道或类别,设置,人工智能应用,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,匹配强度,设置,较强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,匹配理由,设置,英文标题 Rice Pest Detection & AI Q&A System、YOLOv8、国家三等奖三项与名单一致，两年名单中只有这一件同题,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,代码可用性,设置,核心实现可见（PyQt 主程序、检测与问答；自编代码量小）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P035,疑点,设置,仓库未写学校与届次；检测部分直接调用 Ultralytics,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,证据定位,设置,汇编 PDF 第40页，作品编号2025049106,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,作品名,设置,灵兔共语-扑朔v1无障碍监测AIOT,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,学校,设置,南京特殊教育师范学院,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,赛题号或作品编号,设置,2025049106,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,原始奖名,设置,三等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,赛道或类别,设置,人工智能应用,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,匹配强度,设置,较强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,匹配理由,设置,README 写明南京特殊教育师范学院、“灵兔共语”、2025 年国家三等奖，三项与名单一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,核心样本归类,设置,待定,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,核心样本(是/否/待定),设置,待定,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,代码可用性,设置,部分实现（ESP32 固件与 PyQt 可视化；README 称完整源码在另一仓库）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P037,疑点,设置,完整源码所在仓库未核对，先列待定,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,证据定位,设置,汇编 PDF 第178页，作品编号2025030321,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,作品名,设置,"千年之脉，水""蕴""华章——黄河流域水文化多模态资源可视化分析",用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,学校,设置,郑州大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,赛题号或作品编号,设置,2025030321,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,原始奖名,设置,二等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,赛道或类别,设置,信息可视化设计,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,匹配强度,设置,较强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,匹配理由,设置,页面标题“黄河流域水文化”“多模态资源可视化分析”与作品名对应，年份与奖级一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,代码可用性,设置,核心实现可见（Vue 可视化前端；没有数据处理代码）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P038,疑点,设置,仓库未写学校,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1043/2434.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,证据定位,设置,汇编 PDF 第6页，作品编号2025077000,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,作品名,设置,科技平权：生成式人工智能创新驱动下的社会公平与发展,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,学校,设置,上海财经大学,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,赛题号或作品编号,设置,2025077000,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,原始奖名,设置,二等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,年份届次,设置,2025（第18届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,赛道或类别,设置,大数据应用,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,匹配强度,设置,强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,匹配理由,设置,作品名逐字一致，年份与奖级一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,代码可用性,设置,核心实现可见（29 个分析笔记本，另有报告与部分数据）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P039,疑点,设置,赛后一年上传；微博数据在网盘，部分中间文件缺失,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,证据等级归类,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,获奖证据等级,设置,A*,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,获奖证据链接,设置,https://jsjds.blcu.edu.cn/info/1041/2914.htm,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,证据定位,设置,汇编 PDF 第251页，作品编号2026080190,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,作品名,设置,代码西行记,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,学校,设置,齐鲁理工学院,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,赛题号或作品编号,设置,2026080190,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,原始奖名,设置,三等奖,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,年份届次,设置,2026（第19届）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,赛道或类别,设置,软件应用与开发,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,匹配强度,设置,强,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,匹配理由,设置,作品名、届次、奖级、省份（山东）一致,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,核心样本归类,设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,核心样本(是/否/待定),设置,是,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,严格开源归类,设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,严格开源子集(是/否),设置,否,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,代码可用性,设置,核心实现可见（React 前端 27 个页面，Express 后端 19 组接口）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,许可,设置,无许可文件（公开可读但授权不明）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P040,疑点,设置,赛后（2026-12-17）一次性上传,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P212,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,证据定位,设置,汇编 PDF 第64页，A4 赛题，团队 82011897 油专之旅,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,学校,设置,中国石油大学（华东）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,原始奖名,设置,二等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,年份届次,设置,2023（第十二届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,队名,设置,82011897 油专之旅,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,匹配强度,设置,较强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,匹配理由,设置,页面版权署名“油专之旅”与名单队名一致，仓库名含 windpower_upc，赛题与学校吻合,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,代码可用性,设置,"核心实现可见（Flask 单文件 2,864 行，LightGBM 训练与预测）",用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P212,疑点,设置,—,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,证据定位,设置,汇编 PDF 第64页，A5 赛题，团队 14013305 Freedom,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,学校,设置,太原工业学院,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,原始奖名,设置,二等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,年份届次,设置,2023（第十二届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,队名,设置,14013305 Freedom,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,匹配理由,设置,数据库用户名含团队编号 14013305，前端目录名 Freedom 即队名，赛题与奖级一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,代码可用性,设置,核心实现可见（Java 122 个文件，分采集、分析、共享、网关模块）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P215,疑点,设置,—,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,证据定位,设置,汇编 PDF 第49页，A10 赛题，团队 60013883 Edivator,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,学校,设置,北京航空航天大学,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,原始奖名,设置,二等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,年份届次,设置,2024（第十三届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,队名,设置,60013883 Edivator,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,匹配理由,设置,队名、作品名、仓库名都是 Edivator，README 自述全国二等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,代码可用性,设置,核心实现可见（Django 后端 115 个 Python 文件，Vue 前端 53 个）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P216,疑点,设置,赛后一次性上传,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,证据定位,设置,汇编 PDF 第55页，A5 赛题，团队 75012991 白虹贯日,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,学校,设置,苏州大学,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,原始奖名,设置,三等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,年份届次,设置,2024（第十三届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,队名,设置,75012991 白虹贯日,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,匹配理由,设置,目录说明文件写有团队编号 75012991，赛题与奖级一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,代码可用性,设置,核心实现可见（Java 后端 204 个文件，含改造的 PPTist 前端）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P219,疑点,设置,—,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,证据定位,设置,汇编 PDF 第15页，A3 赛题，团队 37015543 G.T.I,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,学校,设置,电子科技大学,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,原始奖名,设置,三等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,年份届次,设置,2026（第十五届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,队名,设置,37015543 G.T.I,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,匹配理由,设置,仓库内获奖证书的学校、项目名、奖级与名单一致；证书署名者是名单中该队成员,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,代码可用性,设置,完整核心实现（第二批已深拆）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,疑点,设置,赛后整理版，只有 1 次提交,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P227,核验深度,设置,源码静读（第二批深拆，引用固定到提交，未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,证据定位,设置,汇编 PDF 第18页，A3 赛题，团队 90015936 智学引擎,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,学校,设置,重庆城市职业学院,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,原始奖名,设置,三等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,年份届次,设置,2026（第十五届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,队名,设置,90015936 智学引擎,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,匹配强度,设置,较强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,匹配理由,设置,队名与作品名都是“智学引擎”，赛题与奖级一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,严格开源归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,严格开源子集(是/否),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,代码可用性,设置,核心实现可见（课堂部分基于开源项目 OpenMAIC；自编部分为 Django 后端与学习计划、测评页面）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,许可,设置,AGPL-3.0,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P228,疑点,设置,学校未在仓库写明；不能把 OpenMAIC 的部分算作原创,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,证据定位,设置,汇编 PDF 第20页，A5 赛题，团队 42015720 海纳智游队,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,学校,设置,河海大学,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,原始奖名,设置,三等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,年份届次,设置,2026（第十五届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,队名,设置,42015720 海纳智游队,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,匹配理由,设置,提交说明标题即团队编号 42015720，赛题与奖级一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,代码可用性,设置,"核心实现可见（Vue 前端 53 个文件，Python 后端 3,939 行，含知识库与路线推荐）",用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P231,疑点,设置,—,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,证据定位,设置,汇编 PDF 第12页，A2 赛题，团队 53011976 BlackBox,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,学校,设置,陕西机电职业技术学院,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,原始奖名,设置,三等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,年份届次,设置,2026（第十五届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,队名,设置,53011976 BlackBox,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,匹配理由,设置,评测记录中的源码路径含团队编号 53011976，赛题与奖级一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,核心样本归类,设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,核心样本(是/否/待定),设置,是,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,代码可用性,设置,核心实现可见（Java 799 个文件，工具白名单、审批、执行、验证、恢复闭环）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,许可,设置,作者声明源代码按 Apache-2.0 授权（2026-11-08 起），但仓库里没有 LICENSE 文件,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P232,疑点,设置,赛后持续开发，当前版本不是参赛版本,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,证据定位,设置,汇编 PDF 第48页，A5 赛题，团队 74013658 Cooooool,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,学校,设置,中国石油大学（华东）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,原始奖名,设置,二等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,年份届次,设置,2024（第十三届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,队名,设置,74013658 Cooooool,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,匹配理由,设置,队名、学校、赛题、奖级与名单一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,核心样本归类,设置,待定,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,核心样本(是/否/待定),设置,待定,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,代码可用性,设置,部分实现,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,许可,设置,MIT,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P201,疑点,设置,奖项属实，但宣称的精调模型、虚拟现实等功能在源码中看不到（D6 深拆），所以仍不列入核心样本,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,证据等级归类,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,获奖证据等级,设置,A*,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,获奖证据链接,设置,https://github.com/tomhill114514-sudo/cs-competition-research/tree/0553a7f,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,证据定位,设置,汇编 PDF 第64页，A4 赛题，团队 90011834 结束乐队,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,证据是否已亲自打开,设置,已打开（汇编本）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,学校,设置,武汉大学,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,原始奖名,设置,二等奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,年份届次,设置,2023（第十二届）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,队名,设置,90011834 结束乐队,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,匹配强度,设置,强,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,匹配理由,设置,页面作者信息写“结束乐队 武汉大学 @ 2023”，与名单队名、学校一致,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,核心样本归类,设置,待定,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,核心样本(是/否/待定),设置,待定,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,严格开源归类,设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,严格开源子集(是/否),设置,否,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,代码可用性,设置,只有前端（预测算法与后端不在此仓库）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,许可,设置,无许可文件（公开可读但授权不明）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,核验深度,设置,目录检查+关键文件静读（未运行）,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P209,疑点,设置,核心算法不可见，先列待定,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P027,疑点,追加,"作品编号 2025019700 不在 2025 年完整获奖名单中（名单 3,625 件，抽取件数与公告一致）；仓库也只写“参加”，不是获奖作品",用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P027,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P044,疑点,追加,"作品编号 2026035207 不在 2026 年完整获奖名单中（4,231 件）；仓库也没有声称获奖，不是获奖作品",用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P044,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P034,疑点,追加,2026 年 200 件一等奖中没有“双舟智清”；燕山大学有一件一等奖《智域方舟——AloT智能水生态监测系统》（2026017524，第293页），主题相近，可能是更名，仓库中没有找到这个名称，仍待核,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P034,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P032,疑点,追加,两年名单中没有“声途智行”；2026 年三等奖《以声代目，智途伴行——面向视障人群的Android辅助出行应用》（2026001234，深圳大学，第237页）主题与省份吻合，可能是更名，仍待核,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P032,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P036,疑点,追加,2025 年名单中没有“猎瞳”或 FalcoVision，无法对应，仍为自述,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P036,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P041,疑点,追加,2025、2026 两年名单中没有对应作品名，仓库也没写届次，仍为自述,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P041,查阅日期,设置,2026-12-22,用户提供的公告汇编 PDF《4C_2025-2026年全国获奖公告与完整名单》（仓库 main 分支 0553a7f）；两年总件数与各奖级件数同官网公告 https://jsjds.blcu.edu.cn/info/1043/2434.htm 、https://jsjds.blcu.edu.cn/info/1041/2914.htm 一致
+P217,疑点,追加,2024 年 A10 赛题只有一支一等奖队伍（57013399 三带一队，中国海洋大学，第46页）；仓库没有队名和学校，不能据此确认,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P217,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P222,疑点,追加,2025 年 A7 赛题有两支一等奖队伍（南京信息工程大学、苏州大学各一）；仓库没有队名和学校，不能确认是哪一支,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P222,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P210,疑点,追加,2023 年 A4 赛题名单中没有南京信息工程大学的队伍，也没有“龙王山风电小分队”；仓库没有声称获奖,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接
+P210,查阅日期,设置,2026-12-22,用户提供的汇编 PDF《中国软件杯_第1至15届全国决赛获奖名单》（仓库 main 分支 0553a7f）；官网 www.cnsoftbei.com 仍无法连接

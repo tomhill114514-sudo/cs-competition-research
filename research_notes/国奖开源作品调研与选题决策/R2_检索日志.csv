@@ -1,0 +1,14 @@
+研究线,平台,检索式,命中范围,有效线索,排除的典型案例,无法访问的链接,备注
+R2,GitHub repo search,计算机设计大赛（分页取全 582）+ 国赛/一等奖/二等奖/三等奖/4C2023-2025/jsjds 等 12 式,635 个去重仓库,进入候选池,个人主页、课程作业、出售源码合集,,第一批执行，本轮复用结果
+R2,GitHub repo search,"""计算机设计大赛"" in:readme；""中国大学生计算机设计大赛"" in:readme",816+377，合并池 1366 仓库，抓 README 1558 份,README 10 位编号精确匹配 4 条（2023013247/2023015586/2023031199/2022012455）,编号不在国奖名单：2023008247,,第一批执行
+R2,GitHub code search,计算机设计大赛 国家级/全国 一二三等奖；国一/国二/国三；作品编号,80–512/式,少量（多为个人主页荣誉列表）,个人主页、证书仓库,,第一批执行；有效率低
+R2,GitHub repo search（路径A）,"2022/2023 一等奖作品短名 ""短名"" in:name,description,readme（260 条）",每条 0–40,ReadingMap、PrePay、Tosl助译、小愈同学、演讲评分、智电未来、3D隐写、工业哨兵、SoulPainter、e网情深,同名不同作品（e网情深、SoulPainter、工业哨兵）,,第一批执行，本轮逐条复核
+R2,jsjds.blcu.edu.cn,往届赛事/大赛动态栏目翻页 + 2021–2026 获奖公告页,2022/2023/2025/2026 公告页已打开；2024 未找到,2023 官方 PDF 原件（4923 行与公告数一致）,,4C2022FinalList.pdf（验证码）；2025 公示 PDF（验证码）；百度网盘链接,本轮执行
+R2,jsjds.blcu.edu.cn,URL 模式 2021–2026congratulations.pdf、4C20xxFinalList.pdf,仅 2023congratulations.pdf 存在,,,其余均 404,本轮执行
+R2,jwc.hznu.edu.cn,2025 国赛获奖名单 PDF（搜索摘要线索）,—,—,,https://jwc.hznu.edu.cn/upload/resources/file/2025/09/28/7901297.pdf（连接重置/404）,本轮执行
+R2,WebSearch,"""2024年（第17届）中国大学生计算机设计大赛获奖公告""",9 条,无官方名单,,高校 PDF 多为 edu.cn 不可达,本轮执行
+R2,本地名单比对,2022/2023 名单 × README 标题片段（≥7字符、去通用片段）,104 仓库初筛→约 12 个有效,DateMinder、大白聊天机器人、BeautyGAN、我的青春不迷茫、拾光同学、ARIMA-SVR-ANN、碳减排,出售源码合集、课程笔记,,第一批执行，本轮复核
+R2,Gitee API,gitee.com/api/v5/search/repositories?q=计算机设计大赛/计算机设计大赛国赛/4C2024/4C2025/计设国二,均返回空数组（未带 token）,0,,,本轮执行；Gitee 路径 B 未做成
+R2,GitHub repo search（路径A）,"2023→2022 二等奖短名 ""短名"" in:name,description,readme（后台，收尾时 164 条）",每条 0–40,1（P045 PIE-studio，弱）,同名/通用词噪声（如“智慧文物”“天空之眼”“妙得”）,,本轮执行，未跑完
+R2,本地 README 池,README 中 2024–2026 十位作品编号 × 国奖声明,17 个含编号仓库,0（均未声明国奖）,只写参赛/省奖,,本轮执行；待官方名单补证
+R2,GitHub clone（blobless）,对 45 条线索逐一 git clone --filter=blob:none --no-checkout 查看目录、提交、许可,40+ 仓库,核心样本 12,空仓库（744306177/nc）、只有 README（JerryChinaWL/-）,,本轮执行；未运行任何代码

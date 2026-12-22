@@ -1,0 +1,20 @@
+研究线,平台,检索式,命中范围,有效线索,排除的典型案例,无法访问的链接,备注
+C02/C03,GitHub API(search/repositories),"软件杯 / 中国软件杯 / cnsoftbei / 软件设计大赛（各≤10页）",968条→去重后与下行合并2664仓库,award_hits 45条（含奖级自述）,ThinkingXuan/RobotQuery（第6届，窗口外）；XUANXUQAQ/pest-identification（第10届，窗口外）,,第一轮（前任）执行，本轮复用结果文件
+C02/C03,GitHub API(search/repositories),"服务外包 / 服创 / fwwb / 服务外包创新创业 / 服务外包大赛 / outsourcing competition",合并后2664仓库，2022后1604,C03候选42个,大量课程作业/省赛（浙江省服务外包大赛）仓库,,第一轮执行
+C02/C03,GitHub API(search/repositories),"软件杯|服务外包 × 一等奖/二等奖/三等奖/国一/国二/国三/特等奖/A1–A11/A01–A10/十三届~十七届服务外包",329条,新增约30条,fucheng2004/TOP-competition-resources（资料合集，非作品）,,第一轮执行
+C02,GitHub API(search/code),"""中国软件杯"" ""赛题名称"" / ""软件杯大赛官网"" ""上一篇"" / ""中国软件杯大赛--"" ""出题企业""",32/3/22个文件,第15届A1/A3/A5/A6赛题页存档（第三方仓库）,,www.cnsoftbei.com,用于赛题清单；存档为第三方副本
+C02,GitHub API(search/code),"""软件杯"" ""获奖名单"" ""一等奖"" ""赛题"" / ""新闻动态 - 软件杯大赛官网"" / ""全国总决赛三等奖"" ""软件杯""",10/3/6,0（无官方名单存档）,个人简历/竞赛资讯聚合仓库,,本轮
+C03,fwwb.org.cn 官网,news/show/380–663 逐页标题扫描,281页,13–17届全部区域赛/全国赛获奖公告、赛题手册公告定位,,"news/show/393附件与528附件为图片PDF（无法文本提取）",本轮；A级来源
+C03,fwwb.org.cn 官方PDF,按团队编号/队名/赛题名反查（超能陆战队、数智面聘、矿视科技、2405146、2401147等）,C03统一表3469条,P251/P252/P253 官方定位；P273反向排除；校准案例服创区域赛三等奖,"有格调队/EduAgent等仅区域奖",,本轮
+C02,WebSearch(allowed_domains=cnsoftbei.com),第十三届“中国软件杯”大赛全国总决赛二等奖获奖名单 A5 中国石油大学（华东）,10,官网页面摘要：A5·74013658 Cooooool·中国石油大学（华东）,,https://www.cnsoftbei.com/content-1-1049-1.html（TLS重置/503）,摘要只算线索，证据记D
+C02,WebSearch,中国软件杯 全国总决赛 获奖名单 一等奖 二等奖 三等奖 作品名称 学校,10,官网第10/11/13届获奖名单页URL；HUST报道“一等奖18支(含特别奖1)、二等奖92、三等奖245”（第13届，仅摘要）,,sse.hust.edu.cn（未尝试，edu.cn默认不可达）,
+校准,jsjds.blcu.edu.cn,2023congratulations.pdf；2024congratulations.pdf；2024-4C.pdf；info/1043/2594.htm,4,2023官方名单（反证第16届一等奖声称）,,https://jsjds.blcu.edu.cn/2024congratulations.pdf（404）,2024-4C.pdf实为研讨会通知
+校准,WebSearch,"""2024年（第17届）中国大学生计算机设计大赛获奖公告"" pdf",9,未得原件；第三方聚合站称一等奖152项,,zjideas.com（非官方，未打开）,
+校准,WebSearch,computer.upc.edu.cn 2024 网络技术挑战赛 获佳绩 国家三等奖 作品,10,2024网挑规程摘要：作品须未曾在其他赛事获全国性奖项,,"computer.upc.edu.cn；bksy.swjtu.edu.cn；www.c4best.cn；net.c4best.cn",摘要未核实
+C03,GitHub API(search/code),"官方15–17届一/二等奖队名逐个检索：HarmonyForge/榫卯智联/又快又队/阿拉丁神灯/智海福澜/鸿鹄先锋队/FireEye火眼巡检/古娜拉黑暗/慧备灵师/深藏bluee队/重生之我是",11次,0（命中均为无关同名词）,Orest-gt/HarmonyForge（同名无关项目）,,高奖级作品公开源码极少
+C03,本地脚本(官方表×仓库md/txt/html),"按届次+赛题把官方队名/学校与25个C03仓库文本比对",25仓库,新增A级匹配2条（P265 麻雀/中南大学 A34 二等奖；P264 有求必印/浙江工业大学之江学院 A23 三等奖）,UJS-IoT2023/SDDMES（同校同题但无队名，弱）,,
+C03,fwwb.org.cn,第十七届《参赛手册》《A类赛题手册》《参赛承诺书》（news/show/598 附件zip）,3份PDF,评审方式/评分表/源码FAQ/知识产权条款；A26禁止提交源代码,,,A级规则来源
+C02,WebSearch(allowed_domains=cnsoftbei.com),第十三届全国总决赛一等奖获奖名单 A10 在线编辑器,10,摘要：A10一等奖 三带一队/中国海洋大学(57013399)；三等奖 无界编辑、智能编辑梦之队,SmartScribe/Edivator/SmartEditor 均无学校信息无法对应,https://www.cnsoftbei.com/content-74-1050-1.html,D级
+C02,WebSearch(allowed_domains=cnsoftbei.com),第十五届中国软件杯大赛 A组赛题 赛题名称 出题企业 A1–A10,10,13届A1/A2/A4/A5/A10、14届A4/A6赛题页标题,,list-3-1.html 等,D级
+C02,WebSearch(allowed_domains=cnsoftbei.com),第十五届全国总决赛三等奖 A3 电子科技大学,7,未能确认P227；另见12届三等奖/二等奖名单页URL（content-1-876/877）,,content-1-876-1.html 等,
+C02,GitHub raw(第三方存档赛题页),Overthinker-code/ZhiYu、lehengzhangJacob/cup、trying-T/A1、Hd-dan000/-、kyle-1227 等,15个文件,15届A1/A3/A4/A5/A6/A7/B1赛题、评分占比、著作权条款,,,R级（第三方存档）
