@@ -1,7 +1,12 @@
 import csv, re, sys
 from collections import defaultdict, Counter
 SRC = "/home/user/cs-competition-research/research_notes/国奖开源作品调研与选题决策/R2_4C国赛名单摘录.csv"
-rows = list(csv.DictReader(open(SRC, encoding="utf-8-sig")))
+SRC2 = SRC.replace("名单摘录.csv", "名单摘录_2025-2026.csv")
+_five = {"软件应用与开发","人工智能应用","物联网应用","信息可视化设计","大数据应用"}
+# 2026-12-22 起：主口径改为 2025+2026 两年；2023 只作对比；2022 不再使用。只统计 5 个软件类大类。
+rows = [r for r in csv.DictReader(open(SRC, encoding="utf-8-sig")) if r["年份"] == "2023"]
+rows += [r for r in csv.DictReader(open(SRC2, encoding="utf-8-sig"))]
+rows = [r for r in rows if r["大类"] in _five]
 # 主题: (组别, 主题名, 正则)
 T = [
  # 技术/形态
@@ -106,34 +111,35 @@ T += [
 classes = ["软件应用与开发","人工智能应用","物联网应用","信息可视化设计","大数据应用"]
 awards = ["一等奖","二等奖","三等奖"]
 def cell(year=None, cls=None, aw=None):
-    return [r for r in rows if (year is None or r["年份"]==year) and (cls is None or r["大类"]==cls) and (aw is None or r["奖级"]==aw)]
+    return [r for r in rows if (r["年份"] in ("2025","2026") if year is None else r["年份"]==year) and (cls is None or r["大类"]==cls) and (aw is None or r["奖级"]==aw)]
 out = []
 summary = []
 for grp, name, pat in T:
     rx = re.compile(pat)
-    hits = [r for r in rows if rx.search(r["作品名"])]
+    hits = [r for r in cell() if rx.search(r["作品名"])]
     def emit(year, cls, aw):
         base = cell(year, cls, aw)
         h = [r for r in base if rx.search(r["作品名"])]
         ex = ";".join(r["作品编号"] for r in sorted(h, key=lambda r: awards.index(r["奖级"]))[:3])
         overall = (year is None and cls is None and aw is None)
         if len(h)>0 or overall or (cls is None and year is None):
-            out.append([grp, name, pat if overall else "同上", year or "2022+2023", cls or "全部大类", aw or "全部奖级", len(h), len(base), f"{len(h)/len(base):.4f}" if base else "", ex])
+            out.append([grp, name, pat if overall else "同上", year or "2025+2026", cls or "全部大类", aw or "全部奖级", len(h), len(base), f"{len(h)/len(base):.4f}" if base else "", ex])
         return len(h), len(base)
     n, N = emit(None, None, None)
     for aw in awards: emit(None, None, aw)
     for c in classes:
         emit(None, c, None)
         for aw in awards: emit(None, c, aw)
-    for y in ["2022","2023"]: emit(y, None, None)
-    # summary
-    n1 = len([r for r in hits if r["奖级"]=="一等奖"]); N1 = len(cell(aw="一等奖"))
-    n22 = len([r for r in hits if r["年份"]=="2022"]); n23 = len([r for r in hits if r["年份"]=="2023"])
-    bycls = Counter(r["大类"] for r in hits)
-    summary.append((grp, name, n, n/len(rows), n1, n1/N1, n22, n22/len(cell("2022")), n23, n23/len(cell("2023")), bycls.most_common(2)))
+    for y in ["2023","2025","2026"]:
+        emit(y, None, None); emit(y, None, "一等奖")
+    k = lambda y, aw=None: (lambda b: (len([r for r in b if rx.search(r["作品名"])]), len(b)))(cell(y, None, aw))
+    summary.append((grp, name, n, N, k(None, "一等奖"), k("2023"), k("2025"), k("2026"), Counter(r["大类"] for r in hits).most_common(2)))
 w = csv.writer(open(sys.argv[1], "w", encoding="utf-8-sig", newline=""))
 w.writerow(["主题组","主题关键词","匹配正则(作品名)","年份","大类","奖级","命中数","该格总行数","占比","示例作品编号(按奖级优先,最多3个)"])
 w.writerows(out)
-for s in sorted(summary, key=lambda s: -s[2]):
-    if s[0]=="细分切入点": print(f"{s[0]}|{s[1]}|{s[2]}|{s[3]:.1%}|一等{s[4]}({s[5]:.1%})|22:{s[6]}({s[7]:.1%})|23:{s[8]}({s[9]:.1%})|{s[10]}")
-print("totals", len(rows), len(cell(aw="一等奖")), len(cell("2022")), len(cell("2023")))
+pc = lambda t: f"{t[0]:,}（{t[0]/t[1]:.1%}）"
+for grp in ("技术形态", "领域人群", "细分切入点"):
+    print("##", grp)
+    for s in sorted([x for x in summary if x[0] == grp], key=lambda s: -s[2]):
+        print(f"| {s[1]} | {s[2]:,} | {s[2]/s[3]:.1%} | {pc(s[4])} | {pc(s[5])} | {pc(s[6])} | {pc(s[7])} | " + "、".join(f"{a} {b}" for a, b in s[8]) + " |")
+print("totals", {y or "2025+2026": (len(cell(y)), len(cell(y, None, "一等奖"))) for y in (None, "2023", "2025", "2026")})
