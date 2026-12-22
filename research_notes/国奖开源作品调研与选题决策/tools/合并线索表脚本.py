@@ -46,7 +46,7 @@ for o in ov:
     for x in allrows:
         pid=x['P编号']
         if o['P编号'].endswith('*'):
-            if not (x.get('赛事ID','').startswith(o['P编号'][:-1]) and x['证据等级归类']=='A'): continue
+            if not (x.get('赛事ID','').startswith(o['P编号'][:-1]) and (x['证据等级归类']=='A' or x['证据等级归类'].startswith('A†'))): continue
         elif pid!=o['P编号']: continue
         if o['操作']=='替换AIpro':
             for k in list(x.keys()):
