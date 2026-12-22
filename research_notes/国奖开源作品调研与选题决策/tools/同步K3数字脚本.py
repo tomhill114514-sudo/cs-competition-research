@@ -18,7 +18,7 @@ def sub(pat, rep, s):
     if not c: print('未匹配', pat[:70])
     return s
 DIM = ['需求', '赛道', '差异', '技术', '数据', '交付', '验证', '演示', '后续']
-for k in ('K017', 'K083', 'K134', 'K028'):
+for k in ('K017', 'K083', 'K028', 'K125', 'K134'):
     d = v(k)
     tot = f"{float(A[k]['主榜总分']):.1f}（{float(M[k]['区间下限总分']):.1f}–{float(M[k]['区间上限总分']):.1f}）"
     if True:   # 各计划表头
@@ -26,6 +26,8 @@ for k in ('K017', 'K083', 'K134', 'K028'):
                 lambda m: f"| {d['rank']} {m.group(1)} {tot} | {'/'.join(g(A[k][x]) for x in DIM)} | {d['q']} | {d['med']}（{d['p10']}–{d['p90']}）｜{d['pf']}｜{d['wf']} |", s)
     drop = [c.split('名')[0].replace('S-', '') for c in sc[1:] if int(A[k][c]) > 10]
     cnt = f"{d['n']}" + (f"（只在{'、'.join(drop)}情景跌出）" if drop else '')
+    if k == 'K134':   # 已停用，只同步计划表头
+        continue
     s = sub(r'(?m)^\| %s \| (\d+)，[^|]*\| [^|]* \| [^|]* \| [^|]* \| \d+/\d+/\d+/\d+ \| [^|]* \|' % k,
             lambda m: f"| {k} | {d['rank']}，{tot} | {d['med']}（{d['p10']}–{d['p90']}） | {d['pf']} | {d['wf']} | {d['q']} | {cnt} |", s)
 d = v('K017')
