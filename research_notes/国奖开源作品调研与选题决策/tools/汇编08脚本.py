@@ -45,10 +45,10 @@ def t_hexin():
     strict = Counter(r['赛事ID'] for r in R02 if r['严格开源子集(是/否)'].startswith('是'))
     lev = Counter((r['赛事ID'], r['获奖证据等级']) for r in R02)
     names = {r['赛事ID']: r['正式名称'] for r in R01}
-    L = ['| 赛事ID | 赛事 | 核心样本数 | 其中 A | 其中 A* | 严格开源子集（许可明确） |', '|---|---|---:|---:|---:|---:|']
+    L = ['| 赛事ID | 赛事 | 核心样本数 | 其中 A | 其中 A\\* | 其中 A† | 严格开源子集（许可明确） |', '|---|---|---:|---:|---:|---:|---:|']
     for k, n in by.most_common():
-        L.append(f"| {k} | {cut(names.get(k, ''), 30)} | {n} | {lev[(k, 'A')]} | {lev[(k, 'A*')]} | {strict[k]} |")
-    L.append(f"| 合计 | | {len(R02)} | {sum(v for (a, b), v in lev.items() if b == 'A')} | {sum(v for (a, b), v in lev.items() if b == 'A*')} | {sum(strict.values())} |")
+        L.append(f"| {k} | {cut(names.get(k, ''), 30)} | {n} | {lev[(k, 'A')]} | {lev[(k, 'A*')]} | {lev[(k, 'A†')]} | {strict[k]} |")
+    L.append(f"| 合计 | | {len(R02)} | {sum(v for (a, b), v in lev.items() if b == 'A')} | {sum(v for (a, b), v in lev.items() if b == 'A*')} | {sum(v for (a, b), v in lev.items() if b == 'A†')} | {sum(strict.values())} |")
     return '\n'.join(L)
 
 
@@ -74,12 +74,12 @@ def t_duojiang():
     if not R02a:
         return '（02a 多奖项对应表尚未生成。）'
     ps = Counter(r['P编号'] for r in R02a)
-    lev = Counter(r['该奖证据等级'] for r in R02a)
+    lev = Counter(r['该奖证据等级(A/B/C/D)'] for r in R02a)
     L = [f'02a 共 {len(R02a)} 行，涉及 {len(ps)} 个作品（P 编号）；各奖项证据等级分布：' + '、'.join(f'{k} {v}' for k, v in sorted(lev.items())) + '。', '',
          '| P编号 | 作品名 | 奖项数 | 各奖项（赛事·年份·奖名·等级） |', '|---|---|---:|---|']
     for p, n in ps.most_common():
         rows = [r for r in R02a if r['P编号'] == p]
-        L.append(f"| {p} | {cut(rows[0]['作品名'], 24)} | {n} | " + '；'.join(cut(f"{r['赛事ID']}·{r['年份届次']}·{r['原始奖名']}·{r['该奖证据等级']}", 50) for r in rows) + ' |')
+        L.append(f"| {p} | {cut(rows[0]['作品名'], 24)} | {n} | " + '；'.join(cut(f"{r['赛事ID']}·{r['年份届次']}·{r['原始奖名']}·{r['该奖证据等级(A/B/C/D)']}", 50) for r in rows) + ' |')
     return '\n'.join(L)
 
 
