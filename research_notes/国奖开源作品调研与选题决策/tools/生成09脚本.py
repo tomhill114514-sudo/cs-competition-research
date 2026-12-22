@@ -1,5 +1,5 @@
 # 生成 09_来源索引与检索日志.csv（协调者）。
-# 来源：01（规则与名单直链）、02/02b（获奖证据与仓库）、E1 数据入口清单、全部研究笔记与交付 Markdown 中的链接、R1–R6 检索日志。
+# 来源：01（规则与名单直链）、02/02b（获奖证据与仓库）、E1 数据入口清单、全部研究笔记与交付 Markdown 中的链接、R1–R6 与 T1 检索日志。
 # 在仓库根目录运行：python3 research_notes/国奖开源作品调研与选题决策/tools/生成09脚本.py
 import csv, re, glob, os
 from collections import OrderedDict, Counter
@@ -110,16 +110,18 @@ order = {'赛事规则': 0, '赛事名单': 1, '获奖证据': 2, '作品仓库'
 rows.sort(key=lambda x: order.get(x[0], 9))
 
 DAY = '2026-12-19'
-for i in range(1, 7):
-    for r in rd(N + f'R{i}_检索日志.csv'):
+for i in ('R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'T1'):
+    for r in rd(N + f'{i}_检索日志.csv'):
         fail = (r.get('无法访问的链接') or '').strip()
         note = '；'.join(x for x in ('排除：' + r['排除的典型案例'] if (r.get('排除的典型案例') or '').strip(' —') else '', '无法访问：' + fail if fail.strip(' —') else '', r.get('备注') or '') if x)
-        rows.append(['检索记录' if not fail.strip(' —') else '检索记录（含无法访问）', r['研究线'], r['平台'], r['检索式'], '', '', f"命中：{r['命中范围']}；有效：{r['有效线索']}", DAY, f'R{i}_检索日志', note])
+        rows.append(['检索记录' if not fail.strip(' —') else '检索记录（含无法访问）', r['研究线'], r['平台'], r['检索式'], '', '', f"命中：{r['命中范围']}；有效：{r['有效线索']}", '2026-12-22' if i == 'T1' else DAY, f'{i}_检索日志', note])
 
 FAIL = [
  ('www.cnsoftbei.com', '中国软件杯历届名单与规则', 'TLS 重置或 503，官方名单一页未打开', '软件杯核心样本为 0；不代表作品未获奖'),
  ('pan.baidu.com / 验证码附件', '4C 2024–2026 最终名单、2026 AI 工具白名单（附件 4）、作品提交模板', '网盘与验证码附件无法自动下载', '近三届 4C 线索最高记 C；大模型类选题的赛道分存在不确定性'),
- ('arxiv.org', 'One Step at a Time（2410.09268）、ACH 等论文全文', '网络策略拒绝', 'K017、K076 的差异分依赖摘要级证据'),
+ ('arxiv.org', 'One Step at a Time（2410.09268）、ACH、ReLayTracer、VeryTrace 等论文全文', '网络策略拒绝；改从公开数据集存储桶读取的请求被权限规则拒绝', 'K017、K076、K091、K024 的差异分依赖摘要级证据'),
+ ('www.researchsquare.com', '田间病害选择性预测预印本 rs-11847600', '不在网络允许范围内，未打开', '若已做过同协议比较，K134 差异降到 1'),
+ ('www.educg.net / www.preprints.org', '希冀平台更新说明；编程提示泄露论文', '网络策略拒绝', 'K017 的国内同类与编程场景泄露率未核实'),
  ('gitcode.com / atomgit.com', '开放原子、开源鸿蒙作品提交平台', '返回 418 或单页空壳', 'C14、C15 部分作品无法对应'),
  ('web.moocollege.com（c4best.cn 数据源）', '中国高校计算机大赛规则与名单', '网络策略拒绝', 'C05 规则多为搜索摘要'),
  ('www.nscscc.com', '龙芯杯历届名单', 'HTTP 403', 'CPU 设计赛样本不全'),

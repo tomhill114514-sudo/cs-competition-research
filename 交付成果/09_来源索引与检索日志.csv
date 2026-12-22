@@ -1401,14 +1401,23 @@
 1400,检索记录,R6,GitHub search/code,开放原子大赛 获奖名单 一等奖 / 开放原子 赛项 一等奖 二等奖 队伍,,,命中：1/14；有效：确认 OpenTenBase、Higress 为仅有的承办方站点源码命中,2026-12-19,R6_检索日志,排除：piaoduoduo/VMObserve 为 OS 赛；dromara 为互联网发展创新大赛
 1401,检索记录,R6,git clone（www.modelscope.cn 创空间）,lvzhaobo/BedtimeStory、flowscolors/chaos_agent、Jacob2023/AI_Creative_Advertising_Company,,,命中：3；有效：两个创空间可克隆（2024-04-12、2024-04-20）,2026-12-19,R6_检索日志,排除：Jacob2023 创空间需登录
 1402,检索记录（含无法访问）,R6,git ls-remote / WebFetch（gitcode.com）,paddleocr_competition/openocr、ocr_recognition、RecognitionPioneer；oh-smartcampus/000057,,,命中：4；有效：无,2026-12-19,R6_检索日志,无法访问：gitcode.com HTTP 418（git 与 WebFetch 均拒绝）；AtomGit 是开放原子/开源鸿蒙赛事的官方提交平台，此项阻塞影响最大
-1403,不可访问来源,,www.cnsoftbei.com,中国软件杯历届名单与规则,,,TLS 重置或 503，官方名单一页未打开,2026-12-19 至 12-22,进度记录,软件杯核心样本为 0；不代表作品未获奖
-1404,不可访问来源,,pan.baidu.com / 验证码附件,4C 2024–2026 最终名单、2026 AI 工具白名单（附件 4）、作品提交模板,,,网盘与验证码附件无法自动下载,2026-12-19 至 12-22,进度记录,近三届 4C 线索最高记 C；大模型类选题的赛道分存在不确定性
-1405,不可访问来源,,arxiv.org,One Step at a Time（2410.09268）、ACH 等论文全文,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,K017、K076 的差异分依赖摘要级证据
-1406,不可访问来源,,gitcode.com / atomgit.com,开放原子、开源鸿蒙作品提交平台,,,返回 418 或单页空壳,2026-12-19 至 12-22,进度记录,C14、C15 部分作品无法对应
-1407,不可访问来源,,web.moocollege.com（c4best.cn 数据源）,中国高校计算机大赛规则与名单,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,C05 规则多为搜索摘要
-1408,不可访问来源,,www.nscscc.com,龙芯杯历届名单,,,HTTP 403,2026-12-19 至 12-22,进度记录,CPU 设计赛样本不全
-1409,不可访问来源,,iot.sjtu.edu.cn,物联网设计竞赛,,,站点 WAF 拦截,2026-12-19 至 12-22,进度记录,C08 只有搜索摘要
-1410,不可访问来源,,gitlab.eduxiji.net（2024–2025 作品库）,系统能力大赛部分作品仓库,,,需要登录,2026-12-19 至 12-22,进度记录,部分作品只见镜像或名单
-1411,不可访问来源,,其余 *.edu.cn,高校新闻与教务处通知,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,B 级证据为 0
-1412,不可访问来源,,*.gov.cn,政策原文、统计公报,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,K123、K125 的政策原文须在本地网络取得
-1413,不可访问来源,,国产大模型官方价目页,API 单价,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,费用估算标为假设
+1403,检索记录,T1,GitHub 仓库搜索,（第二轮短词，created:>2025-06-01）政策匹配；惠企政策；benefits eligibility LLM rules；plant disease uncertainty；提示注入 防护；间接提示注入；prompt injection benchmark chinese；数学 批改 步骤；数学 解题步骤 错误 定位；ebpf io latency；公文 改写；plain language chinese simplification；适老 截图；长辈 手机 助手；SQL 判分；sql autograder；sql equivalence counterexample；doc code blocks test markdown,,,命中：每词前 10 条；有效：F3 #21–#24 的依据,2026-12-22,T1_检索日志,2026-12-22；约 01:00 UTC
+1404,检索记录,T1,GitHub 仓库搜索,（第三轮）documentation code blocks test；docs snippet runner；doc rot code examples；documentation drift executable；markdown code verify agent；docs example CI LLM；tutorial code execution check；文档 代码 可执行；文档 示例代码 检查；SQL grading counterexample；SQL judge equivalence；cosette sql；LExecutor；plant disease selective prediction；plant disease conformal field；eBPF fsync block latency；ebpf io latency layers；page cache block ebpf attribution,,,命中：每词前 5–10 条；有效：living-docs、readme-doctest、README Drift、docs-truth-skill、QASP、Cosette、LExecutor,2026-12-22,T1_检索日志,排除：只做链接或静态检查的 docs-truth-skill（3a745b7）未计入先例；2026-12-22
+1405,检索记录（含无法访问）,T1,网页搜索,答案泄露与编程提示、希冀等国内平台 AI 助教（6 条）,,,命中：每条约 10 个结果；有效：answer-leakage-tutoring、tutor-leakage、conv-vs-ped-tutor、tutor-robustness-eval,2026-12-22,T1_检索日志,无法访问：www.educg.net；www.preprints.org（被网络策略拒绝）；2026-12-22；K017。另有 8 组 GitHub 短词检索，检索式没有逐条留存
+1406,检索记录（含无法访问）,T1,网页搜索,文档示例失效检测；教程代码可执行性实证研究；补全残缺代码上下文；SQL 作业等价判分；田间病害选择性预测；eBPF 跨层 I/O 归因；数学首错符号校验；政务通知简明改写；惠企政策资格自测；老年人看屏引导（10 条）,,,命中：每条约 10 个结果；有效：STATESCOPE、立法文本可读性研究；其余见 T1 §7.2（只有搜索摘要）,2026-12-22,T1_检索日志,无法访问：arxiv.org；www.researchsquare.com（未打开原文）；2026-12-22；K083、K028、K134、K091、K024、K125、K123、K053
+1407,检索记录（含无法访问）,T1,Hugging Face 论文接口,2407.16974；2512.10756；另 12 个 arXiv 编号,,,命中：14 个编号；有效：SelfPiCo 摘要,2026-12-22,T1_检索日志,无法访问：其余 12 个编号无收录；2026-12-22
+1408,检索记录,T1,ACL Anthology 元数据（GitHub）,2026.acl、2026.aacl、2025.ccl,,,命中：3 个 XML 文件；有效：STATESCOPE、Hard2Verify、立法文本可读性研究的摘要,2026-12-22,T1_检索日志,2026-12-22
+1409,检索记录（含无法访问）,T1,公开 arXiv 数据集存储桶,12 个 arXiv 编号的 PDF,,,命中：未执行；有效：无,2026-12-22,T1_检索日志,无法访问：请求被本环境的权限规则拒绝，没有换别的办法；2026-12-22
+1410,不可访问来源,,www.cnsoftbei.com,中国软件杯历届名单与规则,,,TLS 重置或 503，官方名单一页未打开,2026-12-19 至 12-22,进度记录,软件杯核心样本为 0；不代表作品未获奖
+1411,不可访问来源,,pan.baidu.com / 验证码附件,4C 2024–2026 最终名单、2026 AI 工具白名单（附件 4）、作品提交模板,,,网盘与验证码附件无法自动下载,2026-12-19 至 12-22,进度记录,近三届 4C 线索最高记 C；大模型类选题的赛道分存在不确定性
+1412,不可访问来源,,arxiv.org,One Step at a Time（2410.09268）、ACH、ReLayTracer、VeryTrace 等论文全文,,,网络策略拒绝；改从公开数据集存储桶读取的请求被权限规则拒绝,2026-12-19 至 12-22,进度记录,K017、K076、K091、K024 的差异分依赖摘要级证据
+1413,不可访问来源,,www.researchsquare.com,田间病害选择性预测预印本 rs-11847600,,,不在网络允许范围内，未打开,2026-12-19 至 12-22,进度记录,若已做过同协议比较，K134 差异降到 1
+1414,不可访问来源,,www.educg.net / www.preprints.org,希冀平台更新说明；编程提示泄露论文,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,K017 的国内同类与编程场景泄露率未核实
+1415,不可访问来源,,gitcode.com / atomgit.com,开放原子、开源鸿蒙作品提交平台,,,返回 418 或单页空壳,2026-12-19 至 12-22,进度记录,C14、C15 部分作品无法对应
+1416,不可访问来源,,web.moocollege.com（c4best.cn 数据源）,中国高校计算机大赛规则与名单,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,C05 规则多为搜索摘要
+1417,不可访问来源,,www.nscscc.com,龙芯杯历届名单,,,HTTP 403,2026-12-19 至 12-22,进度记录,CPU 设计赛样本不全
+1418,不可访问来源,,iot.sjtu.edu.cn,物联网设计竞赛,,,站点 WAF 拦截,2026-12-19 至 12-22,进度记录,C08 只有搜索摘要
+1419,不可访问来源,,gitlab.eduxiji.net（2024–2025 作品库）,系统能力大赛部分作品仓库,,,需要登录,2026-12-19 至 12-22,进度记录,部分作品只见镜像或名单
+1420,不可访问来源,,其余 *.edu.cn,高校新闻与教务处通知,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,B 级证据为 0
+1421,不可访问来源,,*.gov.cn,政策原文、统计公报,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,K123、K125 的政策原文须在本地网络取得
+1422,不可访问来源,,国产大模型官方价目页,API 单价,,,网络策略拒绝,2026-12-19 至 12-22,进度记录,费用估算标为假设
