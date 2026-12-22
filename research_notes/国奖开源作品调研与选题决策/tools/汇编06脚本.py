@@ -22,6 +22,18 @@ for f in sorted(glob.glob(N+'J[1-9]_项目卡_*.md')):
 top=[r for r in sorted(S.values(),key=lambda r:int(r['主榜名次'])) if int(r['主榜名次'])<=50]
 missing=[r['候选ID'] for r in top if r['候选ID'] not in cards]
 if missing: print('MISSING CARDS',missing)
+M={r['候选ID']:r for r in csv.DictReader(open(N+'F2_排名稳健性模拟.csv',encoding='utf-8-sig'))}
+SC=['S-创新名次','S-按时名次','S-单人名次','S-实验室名次']
+def stab(k,old):
+    """稳定性说明按最新 05a 与 F2 模拟表重新生成，避免写卡时的旧名次残留；保留原文“注：”之后的内容。"""
+    r,m=S[k],M[k]; q={c.replace('名次',''):int(r[c]) for c in SC}
+    n=sum(v<=10 for v in q.values())+(int(r['主榜名次'])<=10)
+    b=min(q,key=q.get); w=max(q,key=q.get); pc=lambda x:f"{float(x)*100:.1f}%"
+    t=f"稳定性（按最新 05 表与 F2 模拟生成）：5 个情景中 {n} 个进前 10；四个调整情景里最好是 {b} 第 {q[b]}，最差是 {w} 第 {q[w]}。区间抽样名次中位数 {float(m['模拟名次中位数']):g}（P10–P90 为 {float(m['模拟名次P10']):g}–{float(m['模拟名次P90']):g}），进前 10 的频率 {pc(m['区间抽样进前10概率'])}。"
+    if float(r['赛道_单人'] if '赛道_单人' in r else 9)<=1.5: t+='主要适配赛事要求 2 人以上，单人情景因此靠后。'
+    if float(r['差异'])<=1.5: t+='**差异分 ≤1.5：已有很接近的工具，第一周须先证明新增量（F2 §6），默认不作首选。**'
+    x=old.find('注：')
+    return t+(old[x:] if x>=0 else '')
 def fix(k,txt):
     r=S[k]; n=int(r['主榜名次'])
     lines=txt.split('\n')
@@ -41,10 +53,11 @@ def fix(k,txt):
         q=m.group(1)
         return m.group(0) if q not in S else m.group(1)+m.group(2)+'（'+m.group(3)+'第 '+S[q]['主榜名次']+' 名'
     t=re.sub(r'(K\d{3})([^K（\n|]{0,30})（([^（）\n|]*?)第 ?\d+ ?名',sync,t)
+    t=re.sub(r'(?m)^稳定性（F2[^\n]*',lambda m:stab(k,m.group(0)),t,count=1)
     t=re.sub(r'(\| 名次 \| 候选 ID[^\n]*\n\|[-| ]+\|\n\|[^\n]*\|\n)',lambda m:m.group(1)+'\n'+note+'\n',t,count=1)
     return t
 L=['# 06 五十个原创项目详卡','',
-'> 版本：2026-12-21（第四批汇编）。研究截止日 2026-12-19；评分以 `05_五十项排名与分项评分.xlsx` 为准（含 `research_notes/国奖开源作品调研与选题决策/F3_评分修订记录.md` 中全部已采纳修订）。',
+'> 版本：2026-12-22（第五批复核后汇编）。研究截止日 2026-12-19；评分以 `05_五十项排名与分项评分.xlsx` 为准（含 `research_notes/国奖开源作品调研与选题决策/F3_评分修订记录.md` 中全部已采纳修订）。',
 '> 结构：第一部分“排名解读与稳健性”（第 1 vs 第 2、第 10 vs 第 11、第 50 名为何保留、四个情景、差异分 ≤1.5 的项目）→ 第二部分“50 张项目卡”（按主榜名次，每张 12 部分：一句话、场景与痛点、国奖案例借鉴、最接近现有方案、赛事与赛道、技术路线、数据、范围与资源、验证设计、90 秒演示、风险与决策、评分）→ 附录一“因评分修订移出前 50 的项目卡”→ 附录二“各批复核意见与重叠分析”。',
 '> 读法：已观测值一律为“无（尚未实验）”，目标值均为“目标（待验证）”；无用户调研的场景一律标【假设·待验证需求】。本排名只反映用户设定的资源与目标（3 人×10 小时/周×12 周≈360 人时，约 2000 元，普通笔记本），不是官方评分，不预测获奖概率。',
 '> 标签：【事实】已打开原始材料核实；【声称】作者/README 自述；【推断（置信度）】；【建议】；【假设·待验证】；【未核实】。','',
@@ -66,7 +79,7 @@ if extra:
     for k in sorted(extra,key=lambda k:int(S[k]['主榜名次'])):
         t=fix(k,cards[k][1]); t=t.replace(f"### 第{int(S[k]['主榜名次']):02d}名 ",f"### （已移出前 50，现第 {S[k]['主榜名次']} 名）",1)
         L+=[t,'','---','']
-L+=['# 附录二　各批复核意见与重叠分析（项目卡代理原文，改分建议的裁定见 F3）','']
+L+=['# 附录二　各批复核意见与重叠分析（项目卡代理原文，改分建议的裁定见 F3）','','> 本附录保留写卡时的原文，其中的名次与分数是**写卡时的旧值**，最新值见本文件开头的速查表。','']
 for fn,sm in summaries:
     L+=[f'## {fn.replace(".md","")}','',re.sub(r'^## 本批小结\s*','',sm).replace('\n### ','\n### '),'']
 open(O+'06_五十个原创项目详卡.md','w',encoding='utf-8').write('\n'.join(L)+'\n')
