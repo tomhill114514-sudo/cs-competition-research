@@ -6,3 +6,6 @@ T1,网页搜索,文档示例失效检测；教程代码可执行性实证研究�
 T1,Hugging Face 论文接口,2407.16974；2512.10756；另 12 个 arXiv 编号,14 个编号,SelfPiCo 摘要,,其余 12 个编号无收录,2026-12-22
 T1,ACL Anthology 元数据（GitHub）,2026.acl、2026.aacl、2025.ccl,3 个 XML 文件,STATESCOPE、Hard2Verify、立法文本可读性研究的摘要,,,2026-12-22
 T1,公开 arXiv 数据集存储桶,12 个 arXiv 编号的 PDF,未执行,无,,请求被本环境的权限规则拒绝，没有换别的办法,2026-12-22
+T1,论文原文（arxiv.org、www.researchsquare.com）,rs-11847600；1906.07124；2606.24124；2605.28836；2410.09268；2501.12339；2608.05959；2401.14279；1907.07484；2508.04679（全文或主要章节）；2508.12082；2107.12052；2007.00644；2610.17256；2501.09527；2607.09251（摘要）,16 篇,F3 #29–#39 的依据,,,2026-12-22；用户放行两个站点后读取
+T1,GitHub 仓库搜索,（第四轮短词）政务 简明、government notice simplify、scheme eligibility、screen guide elderly、detector robustness、text2sql confidence、typosquat；合同 示范文本；租房合同 审查；租赁合同 条款；劳动合同 审查；contract template deviation；sql rewrite LLM；query rewrite equivalence；sql optimization verified；misleading chart；misleading visualization；chart lint,每词前 7–10 条,SaarthiText、simple-but-wrong-breaker、SchemeSetu-LLM、gardi、kiosk-lens、detector-robustness-lab、vigil、ledger-text2sql、sqlD、sqleq、RAG-Agent,notice-fidelity（空壳）；solo2-112104-q008-public-notice（听证追踪，不同题）；validron（只有计划）,,2026-12-22；全部只静读，未运行
+T1,网页搜索,误导图表检测与修正；SQL 改写等价验证评测；租房合同与示范文本比对（3 条）,每条约 10 个结果,MisVisFix、SQL-RewriteBench；ContractNerd 与西班牙租约分析工具（只有搜索摘要）,,aclanthology.org；www.preprints.org（未放行）,2026-12-22
